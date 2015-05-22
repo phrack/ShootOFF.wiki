@@ -1,3 +1,3 @@
 The shot timer is located on the far right-hand side of the main ShootOFF window, next to the webcam feeds. The shot timer starts when the first shot is detected and is reset when you hit the "Reset" button. The shot timer list shows all of your current shots, their timestamp in seconds, and the color of the laser that was used to make the shot. If you click a shot in the shot list its corresponding shot marker will have its color changed to gold on the webcam feed. You can select multiple shots and every shot you select will be changed to gold. Use shift + click and ctrl + click to select or deselect a range or custom set of shots as usual with a list.
 
-![The shot timer list showing two shots with one of them selected and colored gold.](http://i.imgur.com/JH2ZHTu.png) 
+![The shot timer list showing two shots with one of them selected and colored gold.](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/shot_timer.png?raw=true) 
