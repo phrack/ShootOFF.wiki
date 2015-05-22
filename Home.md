@@ -8,7 +8,7 @@ Reddit: http://www.reddit.com/r/ShootOFF/
 Getting Started <br/>
 Configuration <br/>
 Adding a Virtual Target <br/>
-Shot Timer <br/>
+[[Shot Timer|shot-timer]] <br/>
 Using the Projector Arena <br/>
 Webcam Placement <br/>
 Officially Supported Training Protocols <br/>
