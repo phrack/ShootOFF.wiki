@@ -1,0 +1,30 @@
+Contact: project.shootoff@gmail.com <br/>
+YouTube: http://www.youtube.com/channel/UC8vMpX8x-crjduJ99TR3sAA <br/>
+Landing Page: http://phrack.github.io/ShootOFF/ <br/>
+Reddit: http://www.reddit.com/r/ShootOFF/
+
+### Using ShootOFF: The Basics
+
+Getting Started <br/>
+Configuration <br/>
+Adding a Virtual Target <br/>
+Shot Timer <br/>
+Using the Projector Arena <br/>
+Webcam Placement <br/>
+Officially Supported Training Protocols <br/>
+
+### Using ShootOFF: Advanced
+
+Creating a Virtual Target <br/>
+Tag Semantics <br/>
+Testing Virtual Targets, Tags, and Training Protocols
+
+### Troubleshooting
+
+FAQ <br/>
+How Shot Detection Works
+
+### Additional Information
+
+Laser Dry Fire Hardware <br/>
+Alternative Software
