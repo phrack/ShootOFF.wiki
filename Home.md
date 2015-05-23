@@ -22,7 +22,7 @@ Testing Virtual Targets, Tags, and Training Protocols
 ### Troubleshooting
 
 FAQ <br/>
-How Shot Detection Works
+[[How Shot Detection Works | How-Shot-Detection-Works]]
 
 ### Additional Information
 
