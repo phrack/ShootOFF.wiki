@@ -17,7 +17,7 @@ Officially Supported Training Protocols <br/>
 
 Creating a Virtual Target <br/>
 Tag Semantics <br/>
-Testing Virtual Targets, Tags, and Training Protocols
+[[Testing Virtual Targets, Tags, and Training Protocols | Testing-Virtual-Targets,-Tags,-and-Training-Protocols]]
 
 ### Troubleshooting
 
