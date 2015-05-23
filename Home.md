@@ -5,7 +5,7 @@ Reddit: http://www.reddit.com/r/ShootOFF/
 
 ### Using ShootOFF: The Basics
 
-[[Getting Started | Getting-Started] <br/>
+[[Getting Started | Getting-Started]] <br/>
 [[Configuration | Configuration]] <br/>
 [[Adding a Virtual Target | Adding-A-Virtual-Target]] <br/>
 [[Shot Timer|shot-timer]] <br/>
