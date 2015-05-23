@@ -15,7 +15,7 @@ Officially Supported Training Protocols <br/>
 
 ### Using ShootOFF: Advanced
 
-Creating a Virtual Target <br/>
+[[Creating a Virtual Target | Creating-A-Virtual-Target]] <br/>
 [[Tag Semantics | Tag-Semantics]] <br/>
 [[Testing Virtual Targets, Tags, and Training Protocols | Testing-Virtual-Targets,-Tags,-and-Training-Protocols]]
 
