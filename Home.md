@@ -26,5 +26,5 @@ FAQ <br/>
 
 ### Additional Information
 
-Laser Dry Fire Hardware <br/>
+[[Laser Dry Fire Hardware | Laser-Dry-Fire-Hardware]] <br/>
 Alternative Software
