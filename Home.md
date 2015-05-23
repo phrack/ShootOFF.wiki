@@ -20,7 +20,7 @@ Getting Started (Include webcam placement) <br/>
 
 ### Troubleshooting
 
-FAQ <br/>
+[[FAQ | FAQ]] <br/>
 [[How Shot Detection Works | How-Shot-Detection-Works]]
 
 ### Additional Information
