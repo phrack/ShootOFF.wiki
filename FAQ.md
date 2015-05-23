@@ -8,7 +8,7 @@ ShootOFF is not intended to lock you into any specific hardware because [vendor 
 
 ### How do I change the webcam feed resolution?
 
-We do not allow configuration of the resolution of webcam feeds because increasing the size of a feed has performance implications. If you increase the resolution beyond the default ShootOFF prefers, the search space for a shot is larger because there are more pixels. This means that [[shot detection] | How-Shot-Detection-Works]] slows down because it has to look at more pixels to figure out where the shot was. The default resolution was chosen because it is extremely widely supported by webcams and it is a decent balance between performance and display size. There are two possible ways forward if we want to allow this someday:
+We do not allow configuration of the resolution of webcam feeds because increasing the size of a feed has performance implications. If you increase the resolution beyond the default ShootOFF prefers, the search space for a shot is larger because there are more pixels. This means that [[shot detection | How-Shot-Detection-Works]] slows down because it has to look at more pixels to figure out where the shot was. The default resolution was chosen because it is extremely widely supported by webcams and it is a decent balance between performance and display size. There are two possible ways forward if we want to allow this someday:
 
 1. We could make it configurable and leave it to the user to figure it out. This has the downside that some users may not realize why ShootOFF is performing slower at higher resolutions. It may make sense to only allow the resolution to be configured by the terminal as people who use the terminal are likely to be more technical.
 
