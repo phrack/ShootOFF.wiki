@@ -26,4 +26,4 @@ Getting Started (Include webcam placement) <br/>
 ### Additional Information
 
 [[Laser Dry Fire Hardware | Laser-Dry-Fire-Hardware]] <br/>
-Alternative Software
+[[Alternative Software | Alternative-Software]]
