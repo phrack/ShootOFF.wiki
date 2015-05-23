@@ -14,4 +14,4 @@ You can add as many virtual targets as you want, including copies of a target al
 
 The selected target's regions have a gold outline:
 
-![A target outlined in gold to show it has been selected.](https://github.com/phrack/ShootOFF-NG/blob/gh-pages/wiki_images/add_target_1.png?raw=true)
+![A target outlined in gold to show it has been selected.](https://github.com/phrack/ShootOFF-NG/blob/gh-pages/wiki_images/add_target_3.png?raw=true)
