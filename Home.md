@@ -5,12 +5,11 @@ Reddit: http://www.reddit.com/r/ShootOFF/
 
 ### Using ShootOFF: The Basics
 
-Getting Started <br/>
-Configuration <br/>
+Getting Started (Include webcam placement) <br/>
+[[Configuration | Configuration]] <br/>
 [[Adding a Virtual Target | Adding-A-Virtual-Target]] <br/>
 [[Shot Timer|shot-timer]] <br/>
 [[Using the Projector Arena | Using-the-Projector-Arena]] <br/>
-Webcam Placement <br/>
 [[Officially Supported Training Protocols | Officially-Supported-Training-Protocols]] <br/>
 
 ### Using ShootOFF: Advanced
