@@ -11,7 +11,7 @@ Configuration <br/>
 [[Shot Timer|shot-timer]] <br/>
 Using the Projector Arena <br/>
 Webcam Placement <br/>
-Officially Supported Training Protocols <br/>
+[[Officially Supported Training Protocols | Officially-Supported-Training-Protocols]] <br/>
 
 ### Using ShootOFF: Advanced
 
