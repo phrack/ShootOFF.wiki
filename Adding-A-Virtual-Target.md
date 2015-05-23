@@ -1,10 +1,10 @@
 Virtual targets are located in the targets folder along with a PNG version of the same target that you can print and tape to your wall. Any virtual target that is in the targets folder is listed under the Add Target menu:
 
-![The Add Target menu showing targets.](http://i.imgur.com/bsc6fIR.png)
+![The Add Target menu showing targets.](https://github.com/phrack/ShootOFF-NG/blob/gh-pages/wiki_images/add_target_1.png?raw=true)
 
 Clicking one of the listed targets automatically adds the target to the webcam feed:
 
-![A target added to the webcam feed after clicking it under the Add Target menu.](https://github.com/phrack/ShootOFF-NG/blob/gh-pages/wiki_images/add_target_1.png?raw=true)
+![A target added to the webcam feed after clicking it under the Add Target menu.](https://github.com/phrack/ShootOFF-NG/blob/gh-pages/wiki_images/add_target_2.png?raw=true)
 
 You can add as many virtual targets as you want, including copies of a target already on the webcam feed. If you click a virtual target on the webcam feed you can perform the following operations on it:
 
@@ -14,4 +14,4 @@ You can add as many virtual targets as you want, including copies of a target al
 
 The selected target's regions have a gold outline:
 
-![A target outlined in gold to show it has been selected.](http://i.imgur.com/2stsbfb.png)
+![A target outlined in gold to show it has been selected.](https://github.com/phrack/ShootOFF-NG/blob/gh-pages/wiki_images/add_target_1.png?raw=true)
