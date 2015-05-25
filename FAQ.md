@@ -16,7 +16,9 @@ We do not allow configuration of the resolution of webcam feeds because increasi
 
 ### Will ShootOFF be ported to mobile?
 
-The ShootOFF backend is already mostly compatible with Android. However, Android's version of Java is stale (it's missing features found in Java 8) and it does not currently support JavaFX. As a result, porting to Android would require someone to port the code to an older version of Java and create a mobile GUI. While none of this is technically difficult and ShootOFF is not far from the mark, we currently do not have a volunteer that is willing to do it. 
+It's possible this might be easy to do via [JavaFXPorts](http://javafxports.org), but here are considerations for porting manually:
+
+The ShootOFF backend is already mostly compatible with Android. However, Android's version of Java is stale (it's missing features found in Java 8) and it does not currently support JavaFX. As a result, manually porting to Android would require someone to port the code to an older version of Java and create a mobile GUI. While none of this is technically difficult and ShootOFF is not far from the mark, we currently do not have a volunteer that is willing to do it. 
 
 ### I have an idea, can you implement it?
 
