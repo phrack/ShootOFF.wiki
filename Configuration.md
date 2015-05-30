@@ -10,7 +10,7 @@ ShootOFF can be configured by either the command line or GUI. In general, the fo
 
 ### GUI Configuration
 
-To edit the options via the GUI click File -> Preferences. To add one or more cameras, click "Add" then select the cameras you want to add in the pop up and hit enter on your keyboard.
+To edit the options via the GUI click File -> Preferences. To add one or more cameras, click "Add" then double click the camera you want to add in the popup or select the cameras you want to add and hit enter on your keyboard.
 
 ![The shootoff preferences window.](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/configuration.png?raw=true)
 
