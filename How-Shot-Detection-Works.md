@@ -5,6 +5,7 @@ The webcam feed is provided using's Sarxos's [webcam-capture](http://webcam-capt
 1. The most recent frame is read from the webcam.
 1. The frame from the webcam is converted to gray scale, where each pixel is represented as a single byte. The byte value represents the intensity of the pixel, where lower numbers are closer to black, higher numbers are closer to white, and numbers in the middle are some shade of gray. High intensity pixels are those pixels which are bright, like pixels sensed around reflected light such as that from a lit light bulb or laser dot.
 1. A non-adaptive binary thresholding operation is performed on the gray scale image, which converts every pixel below an intensity threshold to black and those above the threshold to white. The intensity threshold is one dimension that can be adjusted to improve detection accuracy based on lighting conditions and the laser used. A brighter laser can use a higher threshold, which will filter out more noise from light sources in the room.
+1. A counting bloom filter is used to eliminate noise from the image.  An adjustable number of previous frames are stored.  Those frames are bitwise AND together, then NOT'd, to create a mask.  This mask is applied over the current frame before the shot detection algorithm is run on the frame.  The oldest frame in the bloom filter is then ejected and replaced with the new one.
 
 ## Phase 2:
 
