@@ -5,7 +5,7 @@ You can create a virtual target by clicking Target -> Create Target... Doing so 
 In the target editor you can add target regions by clicking one of the shape buttons in the toolbar. With a shape button selected, the shape will surround your cursor when it is over the webcam feed's snapshot. You can move the cursor around to get the shape where you want it and place the shape by clicking the snapshot, thus creating a new region. Click the cursor button on the toolbar to select a region for editing. A selected region is darker than all of the other regions. GIF's and PNG's can be used as target regions. If the GIF contains an animation the animation will play one time when the region is added. Image regions are not darkened or outlined when selected. You can perform the following operations on a selected region:
 
 * Move the region: use the arrow keys on your keyboard (hold to move faster)
-* Scale the region: hold shift while hitting the arrow keys on your keyboard (hold to scale faster)
+* Scale the region: hold shift while hitting the arrow keys on your keyboard (hold to scale faster).  **Images cannot be scaled.**
 * Delete the region: hit the delete key on your keyboard
 * Change the color of the region: select a different color from the color drop-down menu on the toolbar
 * Move the region above or below other regions: regions are stacked on top of the snapshot with the most recently added region at the top of the stack. Use the bring forward or send backward buttons on the toolbar to move the selected region up or down one slot in the stack. 
