@@ -1,6 +1,6 @@
 ### What version of Java does ShootOFF require?
 
-You must use Java 8 or newer. Older versions do not include code ShootOFF requires.
+You must use Java 8u40 or newer. Older versions do not include code ShootOFF requires.
 
 ### Will ShootOFF work with my laser trainer?
 
