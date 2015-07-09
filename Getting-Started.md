@@ -2,12 +2,7 @@ ShootOFF started with the premise that laser dry fire training can be enhanced b
 
 ### Installation
 
-There are two ways to use ShootOFF:
-
-1. Run from the link on the right menu bar of the  ShootOFF [homepage](http://phrack.github.io/ShootOFF/). This option will help you install dependencies if you do not already have them and comes with automatic updates, thus you will always be using the newest stable version of ShootOFF.
-1. Download the zip file version and run it locally by double clicking ShootOFF.jar. To use this option you must have Java 8 installed with JavaFX. The easiest way to get all of the dependencies is to simply install [Oracle's](https://java.com/en/download/) version of the JRE. This option requires you to manually update every time a new version of ShootOFF is shipped.
-
-We recommend you use the first option, but if you have problems with it, use the second.
+Download the zip file version and run it locally by double clicking ShootOFF.jar. To use this option you must have Java 8 installed with JavaFX. The easiest way to get all of the dependencies is to simply install [Oracle's](https://java.com/en/download/) version of the JRE. This option requires you to manually update every time a new version of ShootOFF is shipped.
 
 ### Your First Training Session
 
