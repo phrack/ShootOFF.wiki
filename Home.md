@@ -19,6 +19,9 @@ Twitter: https://twitter.com/ShootOFF
 [[Tag Semantics | Tag-Semantics]] <br/>
 [[Testing Virtual Targets, Tags, and Training Protocols | Testing-Virtual-Targets,-Tags,-and-Training-Protocols]]
 
+### Building and contributing
+[[Building ShootOFF on Ubuntu | Build-setup-on-Ubuntu]]<br/>
+
 ### Troubleshooting
 
 [[FAQ | FAQ]] <br/>
