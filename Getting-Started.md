@@ -2,7 +2,7 @@ ShootOFF started with the premise that laser dry fire training can be enhanced b
 
 ### Installation
 
-Note: You must have Java 8 installed with JavaFX. The easiest way to get all of the dependencies is to simply install [Oracle's](https://java.com/en/download/) version of the JRE.
+Note: You must have Java 8 installed with JavaFX. The easiest way to get all of the dependencies is to install [Oracle's](https://java.com/en/download/) version of the JRE.
 
 Download the zip file at our [homepage](https://phrack.github.io/ShootOFF/), extract the zip to a convenient location, and run it locally by double clicking ShootOFF.jar.
 
