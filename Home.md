@@ -25,7 +25,7 @@ Twitter: https://twitter.com/ShootOFF
 ### Troubleshooting
 
 [[FAQ | FAQ]] <br/>
-[[How Shot Detection Works | How-Shot-Detection-Works]]
+[[How Shot Detection Works | How-Shot-Detection-Works]] <br />
 [[Debugging Shot Detection | Debugging-Shot-Detection]]
 
 ### Additional Information
