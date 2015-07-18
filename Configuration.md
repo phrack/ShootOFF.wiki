@@ -25,13 +25,13 @@ There are additional configuration options available on the command line that ca
 
 Options:
 
-* <b>Enable Debug Mode:</b> -d, --debug <br/> Example: ./shootoff.py -d <br/> Example: ./shootoff.py --debug
-* <b>Shot Detection Rate:</b> -r, --detection-rate <br/> Example: ./shootoff.py -r 200 <br/> Example: java -jar ShootOFF.jar --detection-rate 200
-* <b>Laser Intensity Threshold:</b> -i, --laser-intensity <br/> Example: ./shootoff.py -i 230 <br/> Example: java -jar ShootOFF.jar --laser-intensity 230
-* <b>Marker Radius:</b> -m, --marker-radius <br/> Example: ./shootoff.py -m 5 <br/> Example: java -jar ShootOFF.jar --marker-radius 5
-* <b>Ignore Laser Color:</b> -c, --ignore-laser-color <br/> Example: ./shootoff.py -c red <br/> Example: java -jar ShootOFF.jar --ignore-laser-color green
-* <b>Virtual Magazine:</b> -u, --use-virtual-magazine <br/> Example: ./shootoff.py -u 7 <br/> Example: java -jar ShootOFF.jar --use-virtual-magazine=7
-* <b>Inject Malfunctions:</b> -f, --use-malfunctions <br/> Example: ./shootoff.py -f 10.0 <br/> Example: java -jar ShootOFF.jar --use-malfunctions=10.0
+* <b>Enable Debug Mode:</b> -d, --debug <br/> Example: java -jar ShootOFF.jar -d <br/> Example: java -jar ShootOFF.jar --debug
+* <b>Shot Detection Rate:</b> -r, --detection-rate <br/> Example: java -jar ShootOFF.jar -r 200 <br/> Example: java -jar ShootOFF.jar --detection-rate 200
+* <b>Laser Intensity Threshold:</b> -i, --laser-intensity <br/> Example: java -jar ShootOFF.jar -i 230 <br/> Example: java -jar ShootOFF.jar --laser-intensity 230
+* <b>Marker Radius:</b> -m, --marker-radius <br/> Example: java -jar ShootOFF.jar -m 5 <br/> Example: java -jar ShootOFF.jar --marker-radius 5
+* <b>Ignore Laser Color:</b> -c, --ignore-laser-color <br/> Example: java -jar ShootOFF.jar -c red <br/> Example: java -jar ShootOFF.jar --ignore-laser-color green
+* <b>Virtual Magazine:</b> -u, --use-virtual-magazine <br/> Example: java -jar ShootOFF.jar -u 7 <br/> Example: java -jar ShootOFF.jar --use-virtual-magazine=7
+* <b>Inject Malfunctions:</b> -f, --use-malfunctions <br/> Example: java -jar ShootOFF.jar -f 10.0 <br/> Example: java -jar ShootOFF.jar --use-malfunctions=10.0
 
 You can use any combination of the options you'd like. For example, the following command line will turn on debug mode, set the shot detection rate to 200 ms, peg the laser intensity threshold at 230, increase the marker radius to 5 pixels, and ignore red lasers:
 
