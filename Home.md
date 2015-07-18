@@ -7,6 +7,7 @@ Twitter: https://twitter.com/ShootOFF
 ### Using ShootOFF: The Basics
 
 [[Installation & Getting Started | Getting-Started]] <br/>
+[[Camera Setup Tips | Camera Setup Tips]] <br/>
 [[Configuration | Configuration]] <br/>
 [[Adding a Virtual Target | Adding-A-Virtual-Target]] <br/>
 [[Shot Timer|shot-timer]] <br/>
