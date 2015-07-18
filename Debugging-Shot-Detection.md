@@ -7,3 +7,11 @@ Recording can be stopped by right clicking the frame again and hitting "Stop Rec
 The shot debugger shows an internal view of frames right before they are converted to gray scale. This makes it easier to see what noise is not being filtered out in the pre-processing that takes place before searching for a shot. It also makes it easier to see what a shot looks like to shot detection. Sliders along the bottom can be used to adjust some shot detection heuristics to see if noise can be filtered out or a missed shot can be found by making small changes to important values. The title of the debugger shows the camera's effective FPS in real time and the detected brightness of the entire frame. 
 
 ![Stream debugger.](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/stream_debugger.png?raw=true)
+
+Some detection steps log data at level TRACE because they are too noisy for DEBUG. To set the log level to TRACE, add the following VM argument when running ShootOFF:
+
+-Dorg.slf4j.simpleLogger.defaultLogLevel=TRACE
+
+For example:
+
+java -Dorg.slf4j.simpleLogger.defaultLogLevel=TRACE ShootOFF.jar --debug
