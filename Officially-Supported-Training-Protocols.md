@@ -4,7 +4,7 @@ This page describes all of the training protocols maintained by Project ShootOFF
 
 Added in ShootOFF 1.0
 
-Targets: Any target whose regions are annotated with points (e.g. SimpleBulleye_score, ISSF, IPSC, USPSA, etc.)
+Targets: Any target whose regions are annotated with points (e.g. AQT_Silhouette, SimpleBulleye_score, ISSF, IPSC, USPSA, etc.)
 
 Description: Shoot for Score is intended to make practicing trigger control a more enjoyable experience. Print out a scored target, tape it to your wall, and add the corresponding [[virtual target | Adding-A-Virtual-Target]]. After turning on the protocol any shot that hits a scored region will add the corresponding number of points to the score for the detected laser color. Laser colors are scored separately to allow you to challenge a friend. Each shot is recored in the [[shot timer | Shot-Timer]] with the number of points the shot earned you. Score totals are shown in the top left of the webcam feed.
 
@@ -28,7 +28,7 @@ Added in ShootOFF 1.4
 
 Added in ShootOFF 1.4
 
-Targets: Any target whose regions are annotated with points (e.g. SimpleBulleye_score, ISSF, IPSC, USPSA, etc.). Use the ISSF target for the most authentic experience
+Targets: Any target whose regions are annotated with points (e.g. AQT_Silhouette, SimpleBulleye_score, ISSF, IPSC, USPSA, etc.). Use the ISSF target for the most authentic experience
 
 Description: This protocol implements the ISSF 25M Standard Pistol event documented at the bottom of this page: http://www.pistol.org.au/events/disciplines/issf. Print out a scored target, tape it to your wall, and add the corresponding virtual target. When you first start this protocol a window with the title "Delayed Start Interval" will appear. This window allows you to configure the range of times in which a beep can be produced to signal the start of a round. After you hit OK on this window, 10 seconds will elapse to let you position yourself in the room and prepare to fire. ShootOFF signals that a round is about to start by giving the command, "Shooter, make ready!"; after a random period of time within the interval you set previously a beep will occur to signal the start of the round. There are a total of 12 rounds: you will be asked to shoot 5 times within 150 seconds each in four separate rounds, followed by the same thing four more times with 20 seconds per round, and finally, four rounds of 10 seconds. A round will immediately end after 5 shots are fired if the time does not elapse first. When a round ends, ShootOFF will say, "Round over," and will tell you to prepare for the next round by stating, "Shooter, make ready!" if there is another round left. When the event ends (all rounds are completed) ShootOFF will say your score out loud. You can start a new event by clicking Reset on the main ShootOFF window or by adding the Reset target and shooting it from a distance. You can click through your shots in the shot timer before starting a new event. The shot timer will show you the number of points each shot earned and which round the shot occured in. If you are using the ISSF target the best possible score is 600. Anything over 500 is considered to be quite good.
 
