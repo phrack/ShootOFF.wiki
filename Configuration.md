@@ -36,3 +36,11 @@ Options:
 You can use any combination of the options you'd like. For example, the following command line will turn on debug mode, set the shot detection rate to 200 ms, peg the laser intensity threshold at 230, increase the marker radius to 5 pixels, and ignore red lasers:
 
 ./shootoff.py -d -r 200 --laser-intensity 230 -m 5 -c red
+
+### Stream Configuration
+
+You can turn shot detection on and off for certain sectors of a feed by right clicking the feed and clicking "Toggle Shot Detection Sectors". Turning off sectors is useful if you have regions that are getting false shots that you also don't need for your training purposes. For [[shot detection | How-Shot-Detection-Works]], the feed is split into 9 sectors like a tic-tac-toe board. After you click "Toggle Shot Detection Sectors" a grid of check boxes appear on the top left view of the feed. Checked boxes mean the corresponding sector is on. Your changes take affect as soon as you hit "Done". These settings are not persisted across ShootOFF sessions.
+
+In the following screenshot, the far left third of the feed will not have shots detected in it and the right two thirds will work as normal:
+
+![Toggling shot sectors.](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/toggle_sectors.png?raw=true)
