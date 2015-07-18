@@ -4,7 +4,15 @@ While using a projector is highly recommended, you may be able to get away witho
 
 <b>It is significantly harder to use the projector arena with a webcam built into a monitor both because the monitor adds light interference and because it's essentially impossible to get everything lined up correctly. Save yourself a little sanity and don't try to use projector features unless you have an external webcam. On a similar note, do not use a camera that autofocuses or turn the feature off. Projectors, monitors, and autofocus cameras do not mix and you will likely have no luck detecting shots.</b>
 
-To use a projector: click Projector -> Start Arena to open the Projector Arena. Move the arena to your secondary display (e.g. the projector, monitor, or TV) and hit F11 to put the arena in fullscreen mode. Hitting F11 again will exit fullscreen mode. Point your webcam at the secondary display or projection, ensure the webcam tab that is showing the projection feed is selected, and click Projector -> Calibrate to start calibrating. When the calibration process starts a purple region will appear on the open webcam tab's feed, which you should position over the projection the same way you reposition and resize a target. The calibration process is how ShootOFF learns where the arena is and what its bounds are to detect shots on the projection. Hit Projector -> Stop Calibrating to end calibration. 
+To use a projector: point your webcam at the secondary display or projection, ensure the webcam tab that is showing the projection feed is selected, and click Projector -> Start Arena to open the Projector Arena. Opening the arena automatically starts calibration mode. Move the arena to your secondary display (e.g. the projector, monitor, or TV) and hit F11 to put the arena in fullscreen mode. Hitting F11 again or pressing ESC will exit fullscreen mode. In calibration mode shot detection is turned off for the selected feed and a purple region will appear on the open webcam tab's feed, which you should position over the projection the same way you reposition and resize a target. The calibration process is how ShootOFF learns where the arena is and what its bounds are to detect shots on the projection. Hit Projector -> Stop Calibrating to end calibration. You can hit Projector -> Calibrate if you need to calibrate again in the same session.
+
+When calibrating, three options appear at the top of the screen:
+
+* Detect everywhere: continue detecting shots on the entire feed. 
+* Only detect in projector bounds: do not attempt to detect shots that fall outside of where purple rectangle is when calibration ends.
+* Crop feed to projector bounds: this crops frames to the bounds of the purple rectangle as soon as it comes of the camera, thus it is a superset of only detecting in the projector bounds.
+
+We recommend you use one of the latter two options because they allow shot detection filters to tune themselves to the projection area. These settings improve performance by stopping ShootOFF from searching for shots in regions that aren't of interest. You should only use "Detect everywhere" if you need to detect shots outside of the projection. 
 
 The basic calibration process is:
 
