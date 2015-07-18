@@ -14,4 +14,4 @@ Some detection steps log data at level TRACE because they are too noisy for DEBU
 
 For example:
 
-java -Dorg.slf4j.simpleLogger.defaultLogLevel=TRACE ShootOFF.jar --debug
+java -Dorg.slf4j.simpleLogger.defaultLogLevel=TRACE -jar ShootOFF.jar --debug
