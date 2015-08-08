@@ -24,7 +24,6 @@ The ShootOFF backend is already mostly compatible with Android. However, Android
 
 People have mentioned a lot of really cool ideas to us that have not made any version's roadmap because we are currently more interested in maturing the basic features of ShootOFF and in growing the user and contributor base. If you'd like to take a shot at implementing your idea, pull requests are always welcome and we're happy to help as long as you are seriously contributing. Here are examples of cool ideas we've received:
 
-* Create a training protocol that simulates an Appleseed session.
 * Use the edge detection algorithms available in OpenCV to automatically line up targets on the webcam feed and draw initial target regions in the target editor.
 * Present additional diagnostic information to help a shooter with their trigger pull.
 * Use speech-to-text to allow the user to call out common ShootOFF commands (e.g. reset).
