@@ -32,6 +32,14 @@ Targets: Any target whose regions are annotated with points (e.g. AQT_Silhouette
 
 Description: This protocol implements the ISSF 25M Standard Pistol event documented at the bottom of this page: http://www.pistol.org.au/events/disciplines/issf. Print out a scored target, tape it to your wall, and add the corresponding virtual target. When you first start this protocol a window with the title "Delayed Start Interval" will appear. This window allows you to configure the range of times in which a beep can be produced to signal the start of a round. After you hit OK on this window, 10 seconds will elapse to let you position yourself in the room and prepare to fire. ShootOFF signals that a round is about to start by giving the command, "Shooter, make ready!"; after a random period of time within the interval you set previously a beep will occur to signal the start of the round. There are a total of 12 rounds: you will be asked to shoot 5 times within 150 seconds each in four separate rounds, followed by the same thing four more times with 20 seconds per round, and finally, four rounds of 10 seconds. A round will immediately end after 5 shots are fired if the time does not elapse first. When a round ends, ShootOFF will say, "Round over," and will tell you to prepare for the next round by stating, "Shooter, make ready!" if there is another round left. When the event ends (all rounds are completed) ShootOFF will say your score out loud. You can start a new event by clicking Reset on the main ShootOFF window or by adding the Reset target and shooting it from a distance. You can click through your shots in the shot timer before starting a new event. The shot timer will show you the number of points each shot earned and which round the shot occured in. If you are using the ISSF target the best possible score is 600. Anything over 500 is considered to be quite good.
 
+# Bouncing Targets
+
+Added in ShootOFF 3.2
+
+Targets: None required, this protocol adds its own targets
+
+Description: This protocol randomly moves shoot (gray ring) and don't shoot (red ring) targets around the arena. All targets bounce off the arena bounds and targets the same type can bounce off of each other. Don't shoot targets are always able to overlap shoot targets. This protocol is scored. Your score is how many shoot targets you have hit since shooting your last don't shoot target.
+
 # Dueling Tree
 
 Added in ShootOFF 2.1
