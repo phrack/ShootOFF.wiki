@@ -38,7 +38,7 @@ Added in ShootOFF 3.2
 
 Targets: None required, this protocol adds its own targets
 
-Description: This protocol randomly moves shoot (gray ring) and don't shoot (red ring) targets around the arena. All targets bounce off the arena bounds and targets the same type can bounce off of each other. Don't shoot targets are always able to overlap shoot targets. This protocol is scored. Your score is how many shoot targets you have hit since shooting your last don't shoot target.
+Description: This protocol randomly moves shoot (gray ring) and don't shoot (red ring) targets around the arena. All targets bounce off the arena bounds and targets of the same type can bounce off of each other. Don't shoot targets are always able to overlap shoot targets. This protocol is scored. Your score is the tally of how many shoot targets you have hit since shooting your last don't shoot target.
 
 # Dueling Tree
 
