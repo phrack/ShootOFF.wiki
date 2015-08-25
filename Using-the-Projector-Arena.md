@@ -23,6 +23,6 @@ The basic calibration process is:
 
 ![Projector Calibration](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/calibration.png?raw=true)
 
-Add targets to the Projector Arena under Projector -> Add Targets and use training protocols as normal. Training protocols that require the projector arena are disabled unless the arena is open. Shoot at the arena on the secondary display or projection.
+Add targets to the Projector Arena under Projector -> Add Targets and use training exercises as normal. Training exercises that require the projector arena are disabled unless the arena is open. Shoot at the arena on the secondary display or projection.
 
 You can add a background image by clicking Projector -> Background and selecting either one of the default backgrounds or an image from your own computer. 
