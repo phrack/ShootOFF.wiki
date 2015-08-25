@@ -13,13 +13,13 @@ Twitter: https://twitter.com/ShootOFF
 [[Shot Timer|shot-timer]] <br/>
 [[Recording and Viewing sessions| Recording-and-Viewing-Sessions]] <br/>
 [[Using the Projector Arena | Using-the-Projector-Arena]] <br/>
-[[Officially Supported Training Protocols | Officially-Supported-Training-Protocols]] <br/>
+[[Officially Supported Training Exercises | Officially-Supported-Training-Exercises]] <br/>
 
 ### Using ShootOFF: Advanced
 
 [[Creating a Virtual Target | Creating-A-Virtual-Target]] <br/>
 [[Tag Semantics | Tag-Semantics]] <br/>
-[[Testing Virtual Targets, Tags, and Training Protocols | Testing-Virtual-Targets,-Tags,-and-Training-Protocols]]
+[[Testing Virtual Targets, Tags, and Training Exercises | Testing-Virtual-Targets,-Tags,-and-Training-Exercises]]
 
 ### Building and contributing
 [[Building ShootOFF on Ubuntu | Build-setup-on-Ubuntu]]<br/>
