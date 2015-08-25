@@ -21,7 +21,7 @@ Clicking OK will update your settings for the current ShootOFF session and persi
 
 Preferences set on the command line are not persisted across ShootOFF sessions. If you want to persist setting changes, edit shootoff.properties or use the GUI configuration option.
 
-There are additional configuration options available on the command line that cannot be accessed from the GUI. From the command line you can turn on debug mode, which will print additional debug messages that may be helpful in troubleshooting problems, enables [[click-to-shoot | Testing-Virtual-Targets,-Tags,-and-Training-Protocols]], and provides additional tools to [[debug shot detection | Debugging-Shot-Detection]].
+There are additional configuration options available on the command line that cannot be accessed from the GUI. From the command line you can turn on debug mode, which will print additional debug messages that may be helpful in troubleshooting problems, enables [[click-to-shoot | Testing-Virtual-Targets,-Tags,-and-Training-Exercises]], and provides additional tools to [[debug shot detection | Debugging-Shot-Detection]].
 
 Options:
 
