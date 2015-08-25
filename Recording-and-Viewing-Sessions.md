@@ -5,7 +5,7 @@ You can record your shooting sessions by hitting Training -> Record Session. The
 - Target removed
 - Target resized
 - Target moved
-- Training protocol message
+- Training exercise message
 
 You can stop recording by hitting Training -> Stop Recording or by closing ShootOFF. Your session will be saved as soon as you stop recording.
 
