@@ -6,6 +6,8 @@ While using a projector is highly recommended, you may be able to get away witho
 
 To use a projector: point your webcam at the secondary display or projection, ensure the webcam tab that is showing the projection feed is selected, and click Projector -> Start Arena to open the Projector Arena. Opening the arena automatically starts calibration mode. Move the arena to your secondary display (e.g. the projector, monitor, or TV) and hit F11 (CONTROL + COMMAND + F on Mac) to put the arena in fullscreen mode. Hitting F11 (CONTROL + COMMAND + F on Mac) again or pressing ESC will exit fullscreen mode. In calibration mode shot detection is turned off for the selected feed and a purple region will appear on the open webcam tab's feed, which you should position over the projection the same way you reposition and resize a target. The calibration process is how ShootOFF learns where the arena is and what its bounds are to detect shots on the projection. Hit Projector -> Stop Calibrating to end calibration. You can hit Projector -> Calibrate if you need to calibrate again in the same session.
 
+NOTE: On windows, you may have to disable the Windows taskbar on the projector.  Right click the taskbar, click properties, and uncheck "Show taskbar on all displays".  The projector MUST NOT be the primary display on the system for this to work.  That can be changed in display settings.
+
 When calibrating, three options appear at the top of the screen:
 
 * Detect everywhere: continue detecting shots on the entire feed. 
