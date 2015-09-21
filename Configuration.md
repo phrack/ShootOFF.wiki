@@ -11,7 +11,7 @@ ShootOFF can be configured by either the command line or GUI. In general, the fo
 
 ### GUI Configuration
 
-To edit the options via the GUI click File -> Preferences. To add one or more cameras, click "Add" then double click the camera you want to add in the popup or select the cameras you want to add and hit enter on your keyboard. You may also click "Register IP Camera" and enter a descriptive name for the camera and it's URL to register a camera on your network for shot detection. After it is registered it will appear in the add camera popup just like a camera plugged into your computer.
+To edit the options via the GUI click File -> Preferences. To add one or more cameras, click "Add" then double click the camera you want to add in the popup or select the cameras you want to add and hit enter on your keyboard. You may also click "Register IP Camera" and enter a descriptive name for the camera and its URL to register a camera on your network for shot detection. After it is registered it will appear in the add camera popup just like a camera plugged into your computer.
 
 ![Register IP camera dialog](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/add_ipcam.png?raw=true)
 
