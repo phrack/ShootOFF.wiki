@@ -1,6 +1,6 @@
 ShootOFF can be configured by either the command line or GUI. In general, the following properties can be configured:
 
-* <b>Cameras:</b> you can add an arbitrary number of cameras in the GUI and rename them. Names persist across sessions, thus in semi-permanent and permanent setups we recommend giving cameras names that describe what they are pointed at (e.g. "Wall" and "Projector"). If no camera is configured the system's default camera is used.
+* <b>Cameras:</b> you can add an arbitrary number of cameras in the GUI and rename them. You may also register IP cameras to use a camera on your network for shot detection. Names persist across sessions, thus in semi-permanent and permanent setups we recommend giving cameras names that describe what they are pointed at (e.g. "Wall" and "Projector"). If no camera is configured the system's default camera is used.
 * <b>Shot Detection Rate:</b> the rate at which the shot detection algorithm will run in milliseconds. The rate must be an integer whose value is greater than 0. If the shot detection rate is too high, some shots will not be detected. In general, a number that is too low will not cause problems outside of potentially slowing down ShootOFF as it tries to refresh the camera feeds and detect shots more than necessary. The correct rate is dependent on your trainer. The shot laser for a [SIRT Training Pistol](http://nextleveltraining.com/) will stay on as long the trigger is pressed. [LaserLyte](http://www.laserlyte.com/) claims their shot laser stays on for 100 ms for each pull of the trigger. [Laser Ammo](http://www.laser-ammo.com/) leaves the shot laser on for 24 ms by default, 50 ms for the extra duration cap, and will configure any duration you request by reprogramming your cap. As a general rule of thumb, the shot detection rate should be about the same as the duration of your shot laser. The shot detection rate defaults to 40 ms.
 * <b>Laser Intensity Threshold:</b> the intensity threshold that is used in shot detection to filter out everything but the laser. Understanding how [[shot detection | How-Shot-Detection-Works]] works may help you set the threshold. The threshold can be an integer from 1 to 255 and should be the highest value that still allows your shots to be detected. The default laser intensity threshold is 230.
 * <b>Marker Radius:</b> the radius in pixels of the marker that is drawn over each shot that is detected. This value can range from 1 to 20. The default marker radius is 4 pixels.
@@ -11,11 +11,13 @@ ShootOFF can be configured by either the command line or GUI. In general, the fo
 
 ### GUI Configuration
 
-To edit the options via the GUI click File -> Preferences. To add one or more cameras, click "Add" then double click the camera you want to add in the popup or select the cameras you want to add and hit enter on your keyboard.
+To edit the options via the GUI click File -> Preferences. To add one or more cameras, click "Add" then double click the camera you want to add in the popup or select the cameras you want to add and hit enter on your keyboard. You may also click "Register IP Camera" and enter a descriptive name for the camera and it's URL to register a camera on your network for shot detection. After it is registered it will appear in the add camera popup just like a camera plugged into your computer.
+
+![Register IP camera dialog](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/add_ipcam.png?raw=true)
 
 ![The shootoff preferences window.](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/configuration.png?raw=true)
 
-Clicking OK will update your settings for the current ShootOFF session and persist the changes across sessions. Clicking Cancel or closing the preferences window will discard any setting changes you made.
+Clicking OK in the preferences window will update your settings for the current ShootOFF session and persist the changes across sessions. Clicking Cancel or closing the preferences window will discard any setting changes you made aside from deregistering IP cameras. If you want to deregister an IP camera select it in the popup after clicking the "Add" button and click the delete or backspace key on your keyboard.
 
 ### Command Line Configuration
 
