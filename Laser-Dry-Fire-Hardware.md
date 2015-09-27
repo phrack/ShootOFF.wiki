@@ -12,7 +12,7 @@ Laser Ammo + ShootOFF Review:
 
 [NextLevel Training](http://nextleveltraining.com/product_list)
 
-The SIRT Training pistol comfortably supports semi-auto dry fire and doesn't come with the QA baggage, but it's very expensive and only comes in Glock.
+The SIRT Training pistol comfortably supports semi-auto dry fire and doesn't come with the QA baggage, but some versions are very expensive and only comes in Glock models. There are several levels of training pistol available, with weight realism ranging from exact to a Glock 17 to several ounces lighter in the less expensive polymer versions. Next Level Training also offers a resetting AR-based laser kit, if rifle practice is desired.   
 
 [Laser Shot](http://www.lasershot.com/shop-online/firearms.html)
 
