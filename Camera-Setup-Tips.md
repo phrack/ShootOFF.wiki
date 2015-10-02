@@ -5,4 +5,4 @@
 
 This diagram illustrates a reasonable camera set-up when using a projector.
 
-[Reasonable camera placement when using a projector|https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/camera_placement_diagram.png]
+![Reasonable camera placement when using a projector](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/camera_placement_diagram.png)
