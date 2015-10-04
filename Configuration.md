@@ -1,8 +1,6 @@
 ShootOFF can be configured by either the command line or GUI. In general, the following properties can be configured:
 
 * <b>Cameras:</b> you can add an arbitrary number of cameras in the GUI and rename them. You may also register IP cameras to use a camera on your network for shot detection. Names persist across sessions, thus in semi-permanent and permanent setups we recommend giving cameras names that describe what they are pointed at (e.g. "Wall" and "Projector"). If no camera is configured the system's default camera is used.
-* <b>Shot Detection Rate:</b> the rate at which the shot detection algorithm will run in milliseconds. The rate must be an integer whose value is greater than 0. If the shot detection rate is too high, some shots will not be detected. In general, a number that is too low will not cause problems outside of potentially slowing down ShootOFF as it tries to refresh the camera feeds and detect shots more than necessary. The correct rate is dependent on your trainer. The shot laser for a [SIRT Training Pistol](http://nextleveltraining.com/) will stay on as long the trigger is pressed. [LaserLyte](http://www.laserlyte.com/) claims their shot laser stays on for 100 ms for each pull of the trigger. [Laser Ammo](http://www.laser-ammo.com/) leaves the shot laser on for 24 ms by default, 50 ms for the extra duration cap, and will configure any duration you request by reprogramming your cap. As a general rule of thumb, the shot detection rate should be about the same as the duration of your shot laser. The shot detection rate defaults to 40 ms.
-* <b>Laser Intensity Threshold:</b> the intensity threshold that is used in shot detection to filter out everything but the laser. Understanding how [[shot detection | How-Shot-Detection-Works]] works may help you set the threshold. The threshold can be an integer from 1 to 255 and should be the highest value that still allows your shots to be detected. The default laser intensity threshold is 230.
 * <b>Marker Radius:</b> the radius in pixels of the marker that is drawn over each shot that is detected. This value can range from 1 to 20. The default marker radius is 4 pixels.
 * <b>Ignore Laser Color:</b> the color of the laser that ShootOFF should ignore when detecting shots. This value can be red, green, or none. ShootOFF does not ignore any laser color by default.
 * <b>Red and Green Laser Sound:</b> the sound to play when red and green shots are detected respectively. 
@@ -28,16 +26,14 @@ There are additional configuration options available on the command line that ca
 Options:
 
 * <b>Enable Debug Mode:</b> -d, --debug <br/> Example: java -jar ShootOFF.jar -d <br/> Example: java -jar ShootOFF.jar --debug
-* <b>Shot Detection Rate:</b> -r, --detection-rate <br/> Example: java -jar ShootOFF.jar -r 200 <br/> Example: java -jar ShootOFF.jar --detection-rate 200
-* <b>Laser Intensity Threshold:</b> -i, --laser-intensity <br/> Example: java -jar ShootOFF.jar -i 230 <br/> Example: java -jar ShootOFF.jar --laser-intensity 230
 * <b>Marker Radius:</b> -m, --marker-radius <br/> Example: java -jar ShootOFF.jar -m 5 <br/> Example: java -jar ShootOFF.jar --marker-radius 5
 * <b>Ignore Laser Color:</b> -c, --ignore-laser-color <br/> Example: java -jar ShootOFF.jar -c red <br/> Example: java -jar ShootOFF.jar --ignore-laser-color green
 * <b>Virtual Magazine:</b> -u, --use-virtual-magazine <br/> Example: java -jar ShootOFF.jar -u 7 <br/> Example: java -jar ShootOFF.jar --use-virtual-magazine=7
 * <b>Inject Malfunctions:</b> -f, --use-malfunctions <br/> Example: java -jar ShootOFF.jar -f 10.0 <br/> Example: java -jar ShootOFF.jar --use-malfunctions=10.0
 
-You can use any combination of the options you'd like. For example, the following command line will turn on debug mode, set the shot detection rate to 200 ms, peg the laser intensity threshold at 230, increase the marker radius to 5 pixels, and ignore red lasers:
+You can use any combination of the options you'd like. For example, the following command line will turn on debug mode, increase the marker radius to 5 pixels, and ignore red lasers:
 
-java -jar ShootOFF.jar -d -r 200 --laser-intensity 230 -m 5 -c red
+java -jar ShootOFF.jar --debug -m 5 -c red
 
 ### Stream Configuration
 
