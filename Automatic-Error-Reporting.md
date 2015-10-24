@@ -7,9 +7,9 @@ The first time you run ShootOFF you will get the following popup to remind you t
 
 Assuming you leave the checkbox checked, when you get an error it will automatically be sent to our servers. This is what we see at a high level:
 
-The numbers in the circles show how many times the error has happened total. This causes recent and common errors to float to the top of the list, thus allowing us to target our efforts at the most common problems.
-
 ![Exception and log error message with vote tallies](https://github.com/phrack/ShootOFF/raw/gh-pages/wiki_images/error_list.gif)
+
+The numbers in the circles show how many times the error has happened total. This causes recent and common errors to float to the top of the list, thus allowing us to target our efforts at the most common problems.
 
 If we click one of these exceptions we get technical details about the error to help us track down and fix the problem:
 
