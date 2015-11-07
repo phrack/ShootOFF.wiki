@@ -10,12 +10,12 @@ The shot debugger shows an internal view of frames right before they are convert
 
 Some detection steps log data at level TRACE because they are too noisy for DEBUG. To set the log level to TRACE, open logback.xml and change:
 
-  <root level="warn">
-    <appender-ref ref="STDOUT"/>
-  </root>
+    <root level="warn">
+      <appender-ref ref="STDOUT"/>
+    </root>
 
 to:
 
-  <root level="**trace**">
-    <appender-ref ref="STDOUT"/>
-  </root>
+    <root level="**trace**">
+      <appender-ref ref="STDOUT"/>
+    </root>
