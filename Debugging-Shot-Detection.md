@@ -8,10 +8,14 @@ The shot debugger shows an internal view of frames right before they are convert
 
 ![Stream debugger.](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/stream_debugger.png?raw=true)
 
-Some detection steps log data at level TRACE because they are too noisy for DEBUG. To set the log level to TRACE, add the following VM argument when running ShootOFF:
+Some detection steps log data at level TRACE because they are too noisy for DEBUG. To set the log level to TRACE, open logback.xml and change:
 
--Dorg.slf4j.simpleLogger.defaultLogLevel=TRACE
+  <root level="warn">
+    <appender-ref ref="STDOUT"/>
+  </root>
 
-For example:
+to:
 
-java -Dorg.slf4j.simpleLogger.defaultLogLevel=TRACE -jar ShootOFF.jar --debug
+  <root level="**trace**">
+    <appender-ref ref="STDOUT"/>
+  </root>
