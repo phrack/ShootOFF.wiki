@@ -16,6 +16,6 @@ Some detection steps log data at level TRACE because they are too noisy for DEBU
 
 to:
 
-    <root level="**trace**">
+    <root level="trace">
       <appender-ref ref="STDOUT"/>
     </root>
