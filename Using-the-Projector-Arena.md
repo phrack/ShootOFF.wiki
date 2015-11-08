@@ -13,8 +13,8 @@ If auto-calibration fails, scroll to the bottom of this page to learn how to man
 At any point you can set calibration options to one of the three options under Projector -> Calibration Options:
 
 * Detect everywhere: continue detecting shots on the entire feed. 
-* Only detect in projector bounds: do not attempt to detect shots that fall outside of where purple rectangle is when calibration ends.
-* Crop feed to projector bounds: this crops frames to the bounds of the purple rectangle as soon as it comes of the camera, thus it is a superset of only detecting in the projector bounds.
+* Only detect in projector bounds: do not attempt to detect shots that fall outside of the projection bounds (as detected by autocalibration or set manually -- see below)
+* Crop feed to projector bounds: this crops frames to the bounds of the projection as soon as it comes of the camera, thus it is a superset of only detecting in the projector bounds.
 
 We recommend you use one of the latter two options because they allow shot detection filters to tune themselves to the projection area. These settings improve performance by stopping ShootOFF from searching for shots in regions that aren't of interest. You should only use "Detect everywhere" if you need to detect shots outside of the projection.
 
