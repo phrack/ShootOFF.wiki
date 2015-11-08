@@ -10,6 +10,14 @@ If the arena opens on the wrong display you can hit ESC or F11 (CONTROL + COMMAN
 
 If auto-calibration fails, scroll to the bottom of this page to learn how to manually calibrate.
 
+At any point you can set calibration options to one of the three options under Projector -> Calibration Options:
+
+* Detect everywhere: continue detecting shots on the entire feed. 
+* Only detect in projector bounds: do not attempt to detect shots that fall outside of where purple rectangle is when calibration ends.
+* Crop feed to projector bounds: this crops frames to the bounds of the purple rectangle as soon as it comes of the camera, thus it is a superset of only detecting in the projector bounds.
+
+We recommend you use one of the latter two options because they allow shot detection filters to tune themselves to the projection area. These settings improve performance by stopping ShootOFF from searching for shots in regions that aren't of interest. You should only use "Detect everywhere" if you need to detect shots outside of the projection.
+
 Add targets to the Projector Arena under Projector -> Add Targets and use training exercises as normal. Training exercises that require the projector arena are disabled unless the arena is open. Shoot at the arena on the projection.
 
 You can add a background image by clicking Projector -> Background and selecting either one of the default backgrounds or an image from your own computer. 
@@ -21,14 +29,6 @@ If auto calibration fails, you must manually calibrate the arena. The basic manu
 1. Ensure your webcam is placed such that the webcam feed on the main ShootOFF window is showing essentially only the projection.
 2. Ensure the camera and the projection are square with each other.
 3. Align the purple region over the projection by moving and resizing it the same way you would a target and hit Projector -> Stop Calibrating.
-
-When calibrating, three options appear at the top of the screen:
-
-* Detect everywhere: continue detecting shots on the entire feed. 
-* Only detect in projector bounds: do not attempt to detect shots that fall outside of where purple rectangle is when calibration ends.
-* Crop feed to projector bounds: this crops frames to the bounds of the purple rectangle as soon as it comes of the camera, thus it is a superset of only detecting in the projector bounds.
-
-We recommend you use one of the latter two options because they allow shot detection filters to tune themselves to the projection area. These settings improve performance by stopping ShootOFF from searching for shots in regions that aren't of interest. You should only use "Detect everywhere" if you need to detect shots outside of the projection.
 
 You can hit Projector -> Calibrate if you need to calibrate again in the same session.
 
