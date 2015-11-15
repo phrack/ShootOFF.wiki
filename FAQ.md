@@ -16,7 +16,7 @@ Additional suggestions:
 
 - Many bigger city libraries will check out projectors for a day. Check out your local library. If this is an option it would give you a chance to try everything out and see what you really care about feature wise before buying.
 
-- Don't skip the [tips page|Camera-Setup-Tips]
+- Don't skip the [[tips page|Camera-Setup-Tips]]
 
 ### What version of Java does ShootOFF require?
 
