@@ -1,3 +1,23 @@
+### What projector should I buy?
+
+What else do you plan to do with your projector? If you're just planning to use ShootOFF, people have successfully used 15 year old surplused projectors that are huge and act nicely as a space heater while shooting. Others have been happy with very cheap, low resolution projectors that are sometimes available for $30 (www.amazon.com/dp/B00MVPVZ6A/ref=sr_ph_1?ie=UTF8&qid=1437408242). However, these can be a bit dim and hard to see: http://i.imgur.com/Q4KnCyb.jpg. For a projector with a great range of colors that is bright and configurable enough to easily use for movies, gaming, and ShootOFF, we recommend the Optoma gt760 or a newer version of the same model.
+
+Having said that, there are a couple of parameters worth watching in particular if you want to shop around:
+
+- Get the best lumens range you can get for your money. This can make the difference between being unable to see the projection unless the room is totally dark vs. comfortably using the projector in many different circumstances.
+
+- Try not to go with a native resolution lower than 800x600. The native resolution is the most important resolution point because it dictates how much room you actually have to work with. Anything less than 800x600 starts to get cramped very quickly when adding targets.
+
+- Check to see if anyone claims to have successfully watched a movie with the projector. Some low end projectors can't handle motion well, which leads to stuttering or things seemingly jumping out of nowhere wherever motion occurs.
+
+Additional suggestions:
+
+- Try ShootOFF without a projector first. You can use paper targets and a webcam just fine. If you have problems with ShootOFF in general you'd rather know now than after you spend money on a projector (the most common problem is people trying to run ShootOFF on 8+ year old laptops that just aren't powerful enough).
+
+- Many bigger city libraries will check out projectors for a day. Check out your local library. If this is an option it would give you a chance to try everything out and see what you really care about feature wise before buying.
+
+- Don't skip the [tips page|Camera-Setup-Tips]
+
 ### What version of Java does ShootOFF require?
 
 You must use Java 8u40 or newer. Older versions do not include code ShootOFF requires.
@@ -27,8 +47,3 @@ People have mentioned a lot of really cool ideas to us that have not made any ve
 * Use the edge detection algorithms available in OpenCV to automatically line up targets on the webcam feed and draw initial target regions in the target editor.
 * Present additional diagnostic information to help a shooter with their trigger pull.
 * Use speech-to-text to allow the user to call out common ShootOFF commands (e.g. reset).
-* Create a calibration mode that automatically configures ShootOFF to detect shots correctly while removing noise.
-
-### Your YouTube video(s) suck, why don't you make better ones?
-
-The current contributors are more interested in writing code than making videos. If you can do better, we'd be happy to replace the videos on the channel with your submissions. We are happy to provide the video, scripts, and audio from existing videos as well. 
