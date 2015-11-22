@@ -23,6 +23,4 @@ In the ShootOFF directory, build the eclipse project
 
 Import the project into Eclipse using Import -> Existing Projects into Workspace
 
-### **CRITICAL: In the project properties under Java compiler, change the compliance level to 1.8**
-
 You can now run or debug ShootOFF in eclipse
