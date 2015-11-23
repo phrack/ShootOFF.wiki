@@ -1,7 +1,6 @@
-###Overview
-ShootOFF started with the premise that laser dry fire training can be enhanced by using a commodity webcam attached to a computer to detect shots. It has since grown to support precise shot detection on targets and non-trivial training exercises.  
-
 ###Installation
+**Please see our installation video: [ShootOFF Standalone Install Instructions](https://www.youtube.com/watch?v=QFSs1uZSxOU)**
+
 Note: You must have Java 8 installed with JavaFX. The easiest way to get all of the dependencies is to install Oracle's version of the JRE.
 
 After downloading the Oracle JRE, download the zip file at our homepage, extract the zip to a convenient location, and run it locally by double clicking ShootOFF.jar.
