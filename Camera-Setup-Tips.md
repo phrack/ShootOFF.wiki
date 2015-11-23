@@ -1,3 +1,5 @@
+A video demonstrating a typical projection setup is available on our Youtube channel: https://www.youtube.com/watch?v=0CCFZWU06hA
+
 * Try to place the camera in front of the shooter and 3-5 feet from the target. The camera will sense light changes whenever the shooter moves if it is to the side or to the side and behind. These light changes can make ShootOFF's noise filters less reliable.
 * Light sources should be normal: comfortable for the human eye.  Any lighting sources should be casting consistent shadows that do not move. A light behind the shooter will make the filters less reliable if the shooter is moving. Similarly, a light on a ceiling fan will make the filters less reliable if the fan is on.
 * If you have a control panel to configure the camera, lower the camera's exposure a small amount. ShootOFF will try to compensate for it, but the easiest way to get optimal results is to turn it down.  Too high of an exposure time will lower the FPS of your camera and cause shots to be missed!  Too bright of a camera feed will also cause problems for recognizing shot color.
