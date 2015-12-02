@@ -18,6 +18,12 @@ Additional suggestions:
 
 - Don't skip the [[tips page|Camera-Setup-Tips]]
 
+### What if I don't want to buy a projector but want to use the projector arena anyway?
+
+**NOTE: We do not support the "hacks" discussed in this section. If you try one of these approaches and it doesn't work for you, we will not spend time helping you troubleshoot your setup.**
+
+You can use the projector arena on a TV or screen by placing a sheer curtain (e.g. http://www.ikea.com/us/en/catalog/products/90232331/) or tracing paper over the display. For bright screens, you can get away with using thin printer paper. These "hacks" are required because most modern displays have anti-glare measures that absorb too much of a trainer's light.
+
 ### What version of Java does ShootOFF require?
 
 You must use Java 8u40 or newer. Older versions do not include code ShootOFF requires.
@@ -25,12 +31,6 @@ You must use Java 8u40 or newer. Older versions do not include code ShootOFF req
 ### Will ShootOFF work with my laser trainer?
 
 ShootOFF is not intended to lock you into any specific hardware because [vendor lock-in](http://en.wikipedia.org/wiki/Vendor_lock-in) is gross. As a result, you should be able to use ShootOFF with any laser trainer where pulling the trigger makes a laser turn on, although you may need to do a bit of additional [[configuration | Configuration]] to make shot detection work well with your trainer.
-
-### What if I don't want to buy a projector but want to use the projector arena anyway?
-
-**NOTE: We do not support the "hacks" discussed in this section. If you try one of these approaches and it doesn't work for you, we will not spend time helping you troubleshoot your setup.**
-
-You can use the projector arena on a TV or screen by placing a sheer curtain (e.g. http://www.ikea.com/us/en/catalog/products/90232331/) or tracing paper over the display. For bright screens, you can get away with using thin printer paper. These "hacks" are required because most modern displays have anti-glare measures that absorb too much of a trainer's light.
 
 ### How do I change the webcam feed resolution?
 
