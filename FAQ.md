@@ -22,7 +22,7 @@ Additional suggestions:
 
 **NOTE: We do not support the "hacks" discussed in this section. If you try one of these approaches and it doesn't work for you, we will not spend time helping you troubleshoot your setup.**
 
-You can use the projector arena on a TV or screen by placing a sheer curtain (e.g. http://www.ikea.com/us/en/catalog/products/90232331/) or tracing paper over the display. For bright screens, you can get away with using thin printer paper. These "hacks" are required because most modern displays have anti-glare measures that absorb too much of a trainer's light.
+You can use the projector arena on a TV or monitor by placing a sheer curtain (e.g. http://www.ikea.com/us/en/catalog/products/90232331/) or tracing paper over the display. For bright screens, you can get away with using thin printer paper. These "hacks" are required because most modern displays have anti-glare measures that absorb too much of a trainer's light.
 
 ### What version of Java does ShootOFF require?
 
