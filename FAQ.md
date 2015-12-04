@@ -1,3 +1,9 @@
+### What webcam should I buy?
+
+We recommend you use either the Logitech c270 (http://www.amazon.com/Logitech-Webcam-Widescreen-Calling-Recording/dp/B004FHO5Y6/) or the Microsoft LifeCam HD-3000 (http://www.amazon.com/Microsoft-LifeCam-HD-3000-Webcam-T3H-00011/dp/B008ZVRAQS/). You can use other webcams, but some cameras compress the video from the camera before video frames are sent to your computer. This compression can remove details like your shots before software gets a chance to look for them. This is the most common problem people have using ShootOFF.
+
+We are currently researching higher-end cameras to recommend, but this takes time because we are trying to find a camera that is high FPS, with high quality video, and that we can reliably control from software in Windows, Linux, and Mac OS X. 
+
 ### What projector should I buy?
 
 What else do you plan to do with your projector? If you're just planning to use ShootOFF, people have successfully used 15 year old surplused projectors that are huge and act nicely as a space heater while shooting. Others have been happy with very cheap, low resolution projectors that are sometimes available for $30 (www.amazon.com/dp/B00MVPVZ6A/ref=sr_ph_1?ie=UTF8&qid=1437408242). However, these can be a bit dim and hard to see: http://i.imgur.com/Q4KnCyb.jpg. For a projector with a great range of colors that is bright and configurable enough to easily use for movies, gaming, and ShootOFF, we recommend the Optoma gt760 or a newer version of the same model.
