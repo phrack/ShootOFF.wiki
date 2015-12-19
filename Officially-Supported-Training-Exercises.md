@@ -14,7 +14,7 @@ Added in ShootOFF 3.6
 
 Targets: Any target whose regions are annotated with points (e.g. AQT_Silhouette, SimpleBulleye_score, ISSF, IPSC, USPSA, etc.)
 
-Description: This exercise does not require a target, but one may be used to give the shooter something to shoot at. If a target with score areas is used, the scores are displayed and tracked. When the exercise is started you are asked to enter a range for randomly delayed starts, and for the interval (PAR time) in which those scores will be counted. You are then given 10 seconds to position yourself. After a random wait (within the entered range) a beep tells you to draw the pistol from its holster and fire at your target; a chime signals the end of the Par time, to finally re-holster. This process is repeated as long as this exercise is on."
+Description: This exercise does not require a target, but one may be used to give the shooter something to shoot at. If a target with score areas is used, the scores are displayed and tracked. When the exercise is started you are asked to enter a range for randomly delayed starts, and for the interval (PAR time) in which those scores will be counted. You are then given 10 seconds to position yourself. After a random wait (within the entered range) a beep tells you to draw the pistol from its holster and fire at your target; a chime signals the end of the Par time, to finally re-holster. This process is repeated as long as this exercise is on.
 
 # Random Shoot
 
