@@ -8,6 +8,14 @@ Targets: Any target whose regions are annotated with points (e.g. AQT_Silhouette
 
 Description: Shoot for Score is intended to make practicing trigger control a more enjoyable experience. Print out a scored target, tape it to your wall, and add the corresponding [[virtual target | Adding-A-Virtual-Target]]. After turning on the exercise any shot that hits a scored region will add the corresponding number of points to the score for the detected laser color. Laser colors are scored separately to allow you to challenge a friend. Each shot is recored in the [[shot timer | Shot-Timer]] with the number of points the shot earned you. Score totals are shown in the top left of the webcam feed.
 
+# Par Shoot for Score
+
+Added in ShootOFF 3.6
+
+Targets: Any target whose regions are annotated with points (e.g. AQT_Silhouette, SimpleBulleye_score, ISSF, IPSC, USPSA, etc.)
+
+Description: This exercise does not require a target, but one may be used to give the shooter something to shoot at. If a target with score areas is used, the scores are displayed and tracked. When the exercise is started you are asked to enter a range for randomly delayed starts, and for the interval (PAR time) in which those scores will be counted. You are then given 10 seconds to position yourself. After a random wait (within the entered range) a beep tells you to draw the pistol from its holster and fire at your target; a chime signals the end of the Par time, to finally re-holster. This process is repeated as long as this exercise is on."
+
 # Random Shoot
 
 Added in ShootOFF 1.0
