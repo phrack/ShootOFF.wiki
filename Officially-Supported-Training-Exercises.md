@@ -24,6 +24,14 @@ Targets: Any target whose regions are annotated with subtarget names (e.g. Simpl
 
 Description: Random Shoot is intended to help you practice quickly acquiring varying targets. This exercise is used with targets that have regions with distinct names. Print out one of the supported targets and tape it to your wall. Add the corresponding [[virtual target | Adding-A-Virtual-Target]] before turning on the exercise. After the exercise is turned on with an appropriate target, ShootOFF will call out a random string of subtargets. You must shoot these targets in the stated order. If you miss the target you are supposed to shoot, ShootOFF will repeat the name. After you finish with the current string, ShootOFF will generate another random string and you can go again.
 
+# Par Random Shoot
+
+Added in ShootOFF 3.6
+
+Targets: Any target whose regions are annotated with subtarget names (e.g. SimpleBullseye_five_small, IPSC, USPSA)
+
+This exercise works with targets that have subtarget tags assigned to some regions. When the exercise is started you are asked to enter a range for randomly delayed starts, and for the interval (PAR time) in which those scores will be counted. You are then given 10 seconds to position yourself. After a random wait (within the entered range), a randomly selected subtarget is called out, telling you to draw the pistol from its holster and fire at your target; a chime signals the end of the Par time, to finally re-holster. The score for each shot, performed during the PAR time and hitting the subtarget, is points assigned to that subtarget (or 1 if there is no assignment). This process is repeated as long as this exercise is on.
+
 # Timed Holster Drill
 
 Added in ShootOFF 1.4
