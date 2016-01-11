@@ -68,4 +68,4 @@ Added in ShootOFF 2.1
 
 Targets: None required, this exercise adds its own targets
 
-Description: This exercise only works on the projector arena. It will randomly add between 0 and 4 shoot targets and 0 and 4 don't shoot targets. You have 10 seconds to shoot the targets with a grey ring around them without shooting targets that have a red ring around them. Not hitting a shoot target in the provided amount of time counts against you, as does shooting a don't shoot target. After 10 seconds have elapsed, a new random set of targets is presented.
+Description: This exercise only works on the projector arena. It will randomly add between 1 and 6 shoot targets and 1 and 6 don't shoot targets. You have 10 seconds to shoot the targets with a grey ring around them without shooting targets that have a red ring around them. Not hitting a shoot target in the provided amount of time counts against you, as does shooting a don't shoot target. After 10 seconds have elapsed, a new random set of targets is presented.
