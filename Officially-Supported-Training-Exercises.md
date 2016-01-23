@@ -69,3 +69,13 @@ Added in ShootOFF 2.1
 Targets: None required, this exercise adds its own targets
 
 Description: This exercise only works on the projector arena. It will randomly add between 1 and 6 shoot targets and 1 and 6 don't shoot targets. You have 10 seconds to shoot the targets with a grey ring around them without shooting targets that have a red ring around them. Not hitting a shoot target in the provided amount of time counts against you, as does shooting a don't shoot target. After 10 seconds have elapsed, a new random set of targets is presented.
+
+# Steel Challenge
+
+Added in ShootOFF 3.7
+
+Targets: Any set of targets as long as you have at least one stop target
+
+Description: This exercise assumes you will load one of the provided steel challenge courses or lay out your own. When the beep sounds you must shoot every target at least once, ending with the stop target (target with an 's' on it). After you hit the stop target, ShootOFF will tell you your time and how many targets you missed. After you hit the stop target a new round will automatically start.
+
+This exercise is intended to help you practice for [steel challenge competitions](http://steelchallenge.com).
