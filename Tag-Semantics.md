@@ -6,6 +6,7 @@ General tags always apply as long as the target is on a canvas other than the ta
 
 * name:region_name (e.g. name:pepper_popper) -- gives the region a name that can be used to refer to it in command tags. (Added in 2.0)
 * visible:true or false -- if false, the region is not shown. (Added in 2.0)
+* opacity:percent -- percent is a number between 0 and 1.0 specifying the opacity of the non-image region, where 0 is invisible and 1.0 is fully opaque (default is 0.5 if this tag is not specified).
 
 ### Training Exercise Tags
 
