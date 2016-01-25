@@ -44,7 +44,7 @@ Clicking the message will flip the icon and mute the chime for the clicked messa
 
 ![Mute Icon](https://raw.githubusercontent.com/phrack/ShootOFF/master/src/main/resources/images/mute.png)
 
-The fact that you muted the chime for a specific message is saved across ShootOFF sessions.
+The fact that you muted the chime for a specific message is saved across ShootOFF sessions. Clicking a message with a muted chime will unmute the chime.
 
 ### Will ShootOFF work with my laser trainer?
 
