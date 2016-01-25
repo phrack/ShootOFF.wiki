@@ -34,6 +34,18 @@ You can use the projector arena on a TV or monitor by placing a sheer curtain (e
 
 You must use Java 8u40 or newer. Older versions do not include code ShootOFF requires.
 
+### The chimes for diagnostic messages get annoying, can I turn them off?
+
+If the message has this icon next to it the chime is on for that specific message:
+
+![Sound On Icon](https://raw.githubusercontent.com/phrack/ShootOFF/master/src/main/resources/images/sound.png)
+
+Clicking the message will flip the icon and mute the chime for the clicked message:
+
+![Mute Icon](https://raw.githubusercontent.com/phrack/ShootOFF/master/src/main/resources/images/mute.png)
+
+The fact that you muted the chime for a specific message is saved across ShootOFF sessions.
+
 ### Will ShootOFF work with my laser trainer?
 
 ShootOFF is not intended to lock you into any specific hardware because [vendor lock-in](http://en.wikipedia.org/wiki/Vendor_lock-in) is gross. As a result, you should be able to use ShootOFF with any laser trainer where pulling the trigger makes a laser turn on, although you may need to do a bit of additional [[configuration | Configuration]] to make shot detection work well with your trainer.
