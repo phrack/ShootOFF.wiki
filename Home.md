@@ -23,6 +23,7 @@ Twitter: https://twitter.com/ShootOFF
 
 ### Building and contributing
 [[Building ShootOFF on Ubuntu | Build-setup-on-Ubuntu]]<br/>
+[[Gradle and ShootOFF | Gradle-and-ShootOFF]]<br/>
 
 ### Troubleshooting
 
