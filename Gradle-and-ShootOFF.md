@@ -20,7 +20,7 @@ Collaborators have the ability to push code directly to the canonical ShootOFF r
 
 **It is highly recommended that you work within a cloned version of our repository. We do not accept code changes via any mechanism but GitHub. If you are not working in a cloned repository you will end up really annoyed with yourself when you go to contribute your changes and have to do a bunch of extra work to get us to accept them.**
 
-The build script assumes it will be run from a cloned version of the repository because some tasks make changes to version metadata or release files within the repo (e.g. on the gh-pages branch). If you are building from, say, a zip snapshot of the code you will get errors related to the grgit plugin and will have to remove this code to proceed. We will not work around this issue for you because you should be contributing your changes to the community. This means you should always work on ShootOFF within in a cloned repository.
+The build script assumes it will be run from a cloned version of the repository because some tasks make changes to version metadata or release files within the repo (e.g. on the gh-pages branch). If you are building from, say, a zip snapshot of the code you will get errors related to the grgit plugin and will have to remove this code to proceed. We will not work around this issue for you because you should be contributing your changes to the community. This means you should always work on ShootOFF within a cloned repository.
 
 ## Using the Gradle daemon:
 
