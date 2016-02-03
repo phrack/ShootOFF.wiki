@@ -1,4 +1,4 @@
-Due to bug fixes and performance improvements in recent version of Gradle, we suggest you always use the latest version of Gradle.
+Due to bug fixes and performance improvements in recent versions, we suggest you always use the latest version of Gradle.
 
 ## Tasks for contributors:
 
