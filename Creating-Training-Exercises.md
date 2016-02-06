@@ -150,3 +150,37 @@ Remove a button you added with `addShootOFFButton`. You only need to call this i
 `public static void playSounds(final List<File> soundFiles)`
 
 Play a .wav file or multiple .wav files one after another.
+
+## Projector-only Exercise API
+
+The projector-only exercise API is implemented in `com.shootoff.plugins.ProjectorTrainingExerciseBase`. [com.shootoff.plugins.ShootDontShoot](https://github.com/phrack/ShootOFF/blob/main/src/main/java/com/shootoff/plugins/ShootDontShoot.java) is a simple example of a projector-only exercise that you should consider altering to create you first exercise.
+
+***
+`public Optional<Target> addTarget(File target, final double x, final double y)`
+
+Add a target at a specific coordinate. ShootOFF will automatically remove any targets you added when your exercise is destroyed.
+
+Example usage:
+
+    int x = rng.nextInt(((int) super.getArenaWidth() - 100) + 1) + 0;
+    int y = rng.nextInt(((int) super.getArenaHeight() - 100) + 1) + 0;
+    
+    Optional<Target> newTarget = super.addTarget(new File("targets/shoot_dont_shoot/shoot.target"), x, y);
+    if (newTarget.isPresent()) // do something with newTarget.get(). ... 
+                               (or nothing, the target is displayed and usable anyway)
+
+***
+`public void removeTarget(Target target)`
+
+Remove a target you added with `addTarget`. This is not required unless you need to remove a target before the destroy event occurs for your exercise.
+
+Example usage:
+
+    super.removeTarget(newTarget.get());
+
+***
+`public double getArenaWidth()`
+
+`public double getArenaHeight()`
+
+Get the projector arena's current dimensions. This is useful if you need to place a target or image on the arena in a specific and visible location.
