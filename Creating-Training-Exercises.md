@@ -7,7 +7,7 @@ Training exercises are written in [Java](https://en.wikipedia.org/wiki/Java_%28p
 
 If your exercise is intended to be used regardless of how the user is practicing with ShootOFF, it should extend `com.shootoff.plugins.TrainingExerciseBase` -- these are known as _standard exercises_. If the exercise is intended to only work on the [[projector arena|Using-the-Projector-Arena]] it should extend `com.shootoff.plugins.ProjectorTrainingExerciseBase` -- these are known as _projector-only exercises_. 
 
-**Regardless of the type of exercise you are creating, it must implement `com.shootoff.plygins.TrainingExercise` otherwise it cannot be used by ShootOFF**
+**Regardless of the type of exercise you are creating, it must implement `com.shootoff.plugins.TrainingExercise` otherwise it cannot be used by ShootOFF**
 
 The current implementation of the `com.shootoff.plugins.TrainingExercise` interface is available here:
 
