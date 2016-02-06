@@ -22,14 +22,15 @@ Twitter: https://twitter.com/ShootOFF
 [[Testing Virtual Targets, Tags, and Training Exercises | Testing-Virtual-Targets,-Tags,-and-Training-Exercises]]
 
 ### Building and contributing
-[[Building ShootOFF on Ubuntu | Build-setup-on-Ubuntu]]<br/>
-[[Gradle and ShootOFF | Gradle-and-ShootOFF]]<br/>
+[[Building ShootOFF on Ubuntu | Build-setup-on-Ubuntu]] <br/>
+[[Gradle and ShootOFF | Gradle-and-ShootOFF]] <br/>
+[[Creating Training Exercises | Creating-Training-Exercises]] <br/>
 
 ### Troubleshooting
 
 [[FAQ | FAQ]] <br/>
-[[Automatic Error Reporting | Automatic-Error-Reporting]] <br />
-[[How Shot Detection Works | How-Shot-Detection-Works]] <br />
+[[Automatic Error Reporting | Automatic-Error-Reporting]] <br/>
+[[How Shot Detection Works | How-Shot-Detection-Works]] <br/>
 [[Debugging Shot Detection | Debugging-Shot-Detection]]
 
 ### Additional Information
