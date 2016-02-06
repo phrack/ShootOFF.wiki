@@ -19,8 +19,8 @@ Please carefully read the javadoc comments for each method your exercise must im
 
 An exercise should be contained in a single [jar file](https://en.wikipedia.org/wiki/JAR_%28file_format%29). ShootOFF will only recognize the jar as a plugin if it contains a configuration file named `shootoff.xml` at the root of the jar file. Here is an example shootoff.xml file:
 
-`<?xml version="1.0" encoding="UTF-8"?>
-<shootoffExercise exerciseClass="com.shootoff.plugins.ShotScore" />`
+    <?xml version="1.0" encoding="UTF-8"?>
+    <shootoffExercise exerciseClass="com.shootoff.plugins.ShotScore" />
 
 At this time, there is only one interesting parameter to configure: the `exerciseClass`. The `exerciseClass` is essentially your exercises main class. This is the class that implements `com.shootoff.plugins.TrainingExercise` and contains the most important event-processing methods for any exercise.
 
