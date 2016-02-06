@@ -122,7 +122,7 @@ Either enable or disable shot detection for all webcam feeds. It is useful to di
 ***
 `public Button addShootOFFButton(final String text, final EventHandler<ActionEvent> eventHandler)`
 
-Adds a button the right of the reset button the main ShootOFF window. ShootOFF keeps track of the buttons you add and will automatically remove them when your exercise is destroyed.
+Adds a button the right of the reset button on the main ShootOFF window. ShootOFF keeps track of the buttons you add and will automatically remove them when your exercise is destroyed.
 
     this.pauseResumeButton = addShootOFFButton(PAUSE, (event) -> {
         Button pauseResumeButton = (Button) event.getSource();
@@ -149,7 +149,7 @@ Remove a button you added with `addShootOFFButton`. You only need to call this i
 
 `public static void playSounds(final List<File> soundFiles)`
 
-Play a .wav file or multiple .wav files one after another.
+Play a `.wav` file or multiple `.wav` files one after another.
 
 ## Projector-only Exercise API
 
