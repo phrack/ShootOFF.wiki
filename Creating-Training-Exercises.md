@@ -32,7 +32,7 @@ You can view example training exercise jar files in src/test/exercises in the ma
 
 ## Standard Exercise API
 
-The standard exercise API is implemented in `com.shootoff.plugins.TrainingExerciseBase`. [com.shootoff.plugins.ShootForScore](https://github.com/phrack/ShootOFF/blob/master/src/main/java/com/shootoff/plugins/ShootForScore.java) is a simple example of a standard exercise that you should consider altering to create you first exercise.
+The standard exercise API is implemented in `com.shootoff.plugins.TrainingExerciseBase`. [com.shootoff.plugins.ShootForScore](https://github.com/phrack/ShootOFF/blob/master/src/main/java/com/shootoff/plugins/ShootForScore.java) is a simple example of a standard exercise that you should consider altering to create your first exercise.
 
 
 ***
@@ -153,7 +153,7 @@ Play a .wav file or multiple .wav files one after another.
 
 ## Projector-only Exercise API
 
-The projector-only exercise API is implemented in `com.shootoff.plugins.ProjectorTrainingExerciseBase`. [com.shootoff.plugins.ShootDontShoot](https://github.com/phrack/ShootOFF/blob/main/src/main/java/com/shootoff/plugins/ShootDontShoot.java) is a simple example of a projector-only exercise that you should consider altering to create you first exercise.
+The projector-only exercise API is implemented in `com.shootoff.plugins.ProjectorTrainingExerciseBase`. [com.shootoff.plugins.ShootDontShoot](https://github.com/phrack/ShootOFF/blob/main/src/main/java/com/shootoff/plugins/ShootDontShoot.java) is a simple example of a projector-only exercise that you should consider altering to create your first exercise.
 
 ***
 `public Optional<Target> addTarget(File target, final double x, final double y)`
