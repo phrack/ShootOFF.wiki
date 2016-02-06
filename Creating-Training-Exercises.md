@@ -158,7 +158,7 @@ The projector-only exercise API is implemented in `com.shootoff.plugins.Projecto
 ***
 `public Optional<Target> addTarget(File target, final double x, final double y)`
 
-Add a target at a specific coordinate. ShootOFF will automatically remove any targets you added when your exercise is destroyed.
+Add a target to the projector arena at a specific coordinate. ShootOFF will automatically remove any targets you added when your exercise is destroyed.
 
 Example usage:
 
