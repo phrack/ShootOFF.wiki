@@ -26,6 +26,8 @@ At this time, there is only one interesting parameter to configure: the `exercis
 
 To register your training exercise, copy the jar file into `${shootoff.home}/exercises` (create the folder if it doesn't already exist). ShootOFF will detect the new jar file, will automatically register the exercise, and will add it to the training menu if it's a valid ShootOFF exercise. You can unregister an exercise by deleting the jar file, in which case ShootOFF will de-active it if it is enabled and will remove it from the training menu.
 
+If ShootOFF is run standalone `${shootoff.home}` is the current working directory ShootOFF was run from (usually the same directory ShootOFF.jar is in). If ShootOFF is run from web start (i.e. the browser) `${shootoff.home}` is ${HOME}/.shootoff. For example, if the username is `neil` and the user is running Windows, `${shootoff.home}` when run from the browser is `C:\user\neil\.shootoff\`.
+
 You can view example training exercise jar files in src/test/exercises in the main ShootOFF repository. Aside from Unknown.jar, which is not a valid ShootOFF exercise, the rest are copies of default exercises implemented as modular exercises.
 
 ## Standard Exercise API
