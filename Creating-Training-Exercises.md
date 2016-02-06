@@ -5,7 +5,7 @@ Training exercises are written in [Java](https://en.wikipedia.org/wiki/Java_%28p
 [com.shootoff.plugins.TrainingExerciseBase](https://github.com/phrack/ShootOFF/blob/master/src/main/java/com/shootoff/plugins/TrainingExerciseBase.java) <br />
 [com.shootoff.plugins.ProjectorTrainingExerciseBase](https://github.com/phrack/ShootOFF/blob/master/src/main/java/com/shootoff/plugins/ProjectorTrainingExerciseBase.java)
 
-If your exercise is intended to be used regardless of how the user is practicing with ShootOFF, it should extend `com.shootoff.plugins.TrainingExerciseBase` -- these are known as _standard plugins_. If the exercise is intended to only work on the [[projector arena|Using-the-Projector-Arena]] it should extend `com.shootoff.plugins.ProjectorTrainingExerciseBase` -- these are known as _projector-only plugins_. 
+If your exercise is intended to be used regardless of how the user is practicing with ShootOFF, it should extend `com.shootoff.plugins.TrainingExerciseBase` -- these are known as _standard exercises_. If the exercise is intended to only work on the [[projector arena|Using-the-Projector-Arena]] it should extend `com.shootoff.plugins.ProjectorTrainingExerciseBase` -- these are known as _projector-only exercises_. 
 
 **Regardless of the type of exercise you are creating, it must implement `com.shootoff.plygins.TrainingExercise` otherwise it cannot be used by ShootOFF**
 
@@ -17,13 +17,134 @@ Please carefully read the javadoc comments for each method your exercise must im
 
 ## Packaging and Using Modular Training Exercises
 
-Exercises should be self-contained a single [jar file](https://en.wikipedia.org/wiki/JAR_%28file_format%29). ShootOFF will only recognize the jar as a plugin if it is contains a configuration file named `shootoff.xml` as the root of the jar file. Here is an example shootoff.xml file:
+Exercises should be contained in a single [jar file](https://en.wikipedia.org/wiki/JAR_%28file_format%29). ShootOFF will only recognize the jar as a plugin if it contains a configuration file named `shootoff.xml` at the root of the jar file. Here is an example shootoff.xml file:
 
 `<?xml version="1.0" encoding="UTF-8"?>
 <shootoffExercise exerciseClass="com.shootoff.plugins.ShotScore" />`
 
 At this time, there is only one interesting parameter to configure: the `exerciseClass`. The `exerciseClass` is essentially your exercises main class. This is the class that implements `com.shootoff.plugins.TrainingExercise` and contains the most important event-processing methods for any exercise.
 
-To register your training exercise, copy the jar file into `${shootoff.home}/exercises` (create the folder if it doesn't already exist). ShootOFF will detect the new jar file and will automatically register the exercise and add it to the training menu if it's a valid ShootOFF exercise. You can unregister an exercise by deleting the jar file, in which case ShootOFF will de-active it if it is enabled and will remove it from the training menu.
+To register your training exercise, copy the jar file into `${shootoff.home}/exercises` (create the folder if it doesn't already exist). ShootOFF will detect the new jar file, will automatically register the exercise, and will add it to the training menu if it's a valid ShootOFF exercise. You can unregister an exercise by deleting the jar file, in which case ShootOFF will de-active it if it is enabled and will remove it from the training menu.
 
-You can view example training exercise jar files in src/test/exercises. Aside from Unknown.jar, which is not a valid ShootOFF exercise, the rest are copies of default exercises implemented as modular exercises.
+You can view example training exercise jar files in src/test/exercises in the main ShootOFF repository. Aside from Unknown.jar, which is not a valid ShootOFF exercise, the rest are copies of default exercises implemented as modular exercises.
+
+## Standard Exercise API
+
+The standard exercise API is implemented in `com.shootoff.plugins.TrainingExerciseBase`. [com.shootoff.plugins.ShootForScore](https://github.com/phrack/ShootOFF/blob/master/src/main/java/com/shootoff/plugins/ShootForScore.java) is a simple example of a standard exercise that you should consider altering to create you first exercise.
+
+
+***
+`public void getDelayedStartInterval(final DelayedStartListener listener)`
+
+Ask the user for a delayed start interval which can be used to pick a random delay for exercise rounds.
+
+Example usage:
+
+    public class YourExercise extends TrainingExerciseBase implements TrainingExercise, **DelayedStartListener** {
+        ...
+        super.getDelayedStartInterval(this);
+        ...
+
+        @Override
+        public void updatedDelayedStartInterval(int min, int max) {
+            delayMin = min;
+            delayMax = max; 
+        }
+
+        ...
+
+        final int randomDelay = new Random().nextInt((delayMax - delayMin) + 1) + delayMin;
+
+***
+`public void getParInterval(final ParListener listener)`
+
+Similar to getDelayedStartInterval, but for retrieving a par interval.
+
+***
+`public void addShotTimerColumn(String name, int width)`
+
+Add a column to the shot timer table on the main ShootOFF window. ShootOFF keeps track of any columns you add and will automatically remove them when your exercise is destroyed.
+
+Example usage:
+
+    super.addShotTimerColumn("Round", 80);
+
+***
+`public void setShotTimerColumnText(final String name, final String value)`
+
+Set the text of an exercise-specific column (added with `addShotTimerColumn`) in the shot timer table on the main ShootOFF window.
+
+Example usage:
+
+    super.setShotTimerColumnText("Round", "1");
+
+***
+`public void setShotTimerRowColor(final Color c)`
+
+Set the background color for an row added to the shot timer table on the main ShootOFF window after this method is called. This is useful for visually separating data for different rounds.
+
+Example usage:
+
+    if (coloredRows) {
+        thisSuper.setShotTimerRowColor(Color.LIGHTGRAY);
+    } else {
+        // Set default background color
+        thisSuper.setShotTimerRowColor(null);
+    }
+
+***
+`public void showTextOnFeed(String message)`
+
+Show `message` in the top left corner of all webcam feeds. Any message is automatically removed when your exercise is destroyed.
+
+Example usage:
+
+    String message = String.format("red score: %d%ngreen score: %d", redScore, greenScore);
+    super.showTextOnFeed(message);
+
+***
+`public void clearShots()`
+
+Clear all shots that have been detected on all active webcam feeds.
+
+***
+`public void reset()`
+
+Perform the same operation that occurs when the user hits the reset button (this clears all shots, resets shot detection filters, and resets whatever exercise is active.
+
+***
+`public void pauseShotDetection(final boolean isPaused)`
+
+Either enable or disable shot detection for all webcam feeds. It is useful to disable shot detection (e.g. `this.pauseShotDetection(true)` when you are intentionally making the user wait and do not want to process their shots.
+
+***
+`public Button addShootOFFButton(final String text, final EventHandler<ActionEvent> eventHandler)`
+
+Adds a button the right of the reset button the main ShootOFF window. ShootOFF keeps track of the buttons you add and will automatically remove them when your exercise is destroyed.
+
+    this.pauseResumeButton = addShootOFFButton(PAUSE, (event) -> {
+        Button pauseResumeButton = (Button) event.getSource();
+            if (PAUSE.equals(pauseResumeButton.getText())) {
+                pauseResumeButton.setText("Resume");
+                repeatExercise = false;
+                pauseShotDetection(true);
+            } else {
+                pauseResumeButton.setText(PAUSE);
+                repeatExercise = true;
+                executorService.schedule(new SetupWait(), RESUME_DELAY, TimeUnit.SECONDS);
+            }
+    });
+
+***
+`public void removeShootOFFButton(final Button exerciseButton)`
+
+Remove a button you added with `addShootOFFButton`. You only need to call this if you are intentionally removing a button before the destroy event. ShootOFF will automatically remove any button you added when your exercise is destroyed.
+
+***
+`public static void playSound(String soundFilePath)`
+
+`public static void playSound(File soundFile)`
+
+`public static void playSounds(final List<File> soundFiles)`
+
+Play a .wav file or multiple .wav files one after another.
