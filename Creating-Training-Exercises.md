@@ -17,7 +17,7 @@ Please carefully read the javadoc comments for each method your exercise must im
 
 ## Packaging and Using Modular Training Exercises
 
-Exercises should be contained in a single [jar file](https://en.wikipedia.org/wiki/JAR_%28file_format%29). ShootOFF will only recognize the jar as a plugin if it contains a configuration file named `shootoff.xml` at the root of the jar file. Here is an example shootoff.xml file:
+An exercise should be contained in a single [jar file](https://en.wikipedia.org/wiki/JAR_%28file_format%29). ShootOFF will only recognize the jar as a plugin if it contains a configuration file named `shootoff.xml` at the root of the jar file. Here is an example shootoff.xml file:
 
 `<?xml version="1.0" encoding="UTF-8"?>
 <shootoffExercise exerciseClass="com.shootoff.plugins.ShotScore" />`
