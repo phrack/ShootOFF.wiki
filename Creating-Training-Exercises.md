@@ -170,6 +170,20 @@ Example usage:
                                (or nothing, the target is displayed and usable anyway)
 
 ***
+`public void showTextOnFeed(String message)`
+
+`public void showTextOnFeed(String message, boolean showOnArena)`
+
+`public void showTextOnFeed(String message, int x, int y, Color backgroundColor, Color textColor, Font font)`
+
+Show a message on all webcam feeds and the arena, all webcam feeds and not the arena, or all webcam feeds and the arena with a custom location, color, and font configuration for the message on the arena. Once location, colors, and fonts are set for an arena message they will continue to be used by `showTextOnFeed` versions that do not set them for the duration of the exercise's session.
+
+Example usage:
+
+    super.showTextOnFeed("left score: 0\nright score: 0", 50, 100, Color.NAVY, Color.YELLOW, 
+        new Font(Font.getDefault().getFamily(), 20));
+
+***
 `public void removeTarget(Target target)`
 
 Remove a target you added with `addTarget`. This is not required unless you need to remove a target before the destroy event occurs for your exercise.
