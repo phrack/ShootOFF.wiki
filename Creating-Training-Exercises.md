@@ -179,6 +179,20 @@ Example usage:
     super.removeTarget(newTarget.get());
 
 ***
+`public void setArenaBackground(LocatedImage background)`
+
+Set the background of the projector arena to an image that is either a file on the filesystem or a JAR resource. GIF or PNG is preferred because JPG can be flaky with JavaFX.
+
+Example usage:
+
+    super.setArenaBackground(new LocatedImage(new File("images/some_image.png").toURI().toString()));
+
+    String resourceFilename = "/arena/backgrounds/hickok45_autumn.gif";
+    InputStream is = this.getClass().getClassLoader().getResourceAsStream(resourceFilename);
+    LocatedImage img = new LocatedImage(is, resourceFilename);
+    super.setArenaBackground(img);
+
+***
 `public double getArenaWidth()`
 
 `public double getArenaHeight()`
