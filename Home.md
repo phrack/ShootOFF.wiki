@@ -22,7 +22,7 @@ Twitter: https://twitter.com/ShootOFF
 [[Testing Virtual Targets, Tags, and Training Exercises | Testing-Virtual-Targets,-Tags,-and-Training-Exercises]]
 
 ### Building and contributing
-[[Building ShootOFF on Ubuntu | Build-setup-on-Ubuntu]] <br/>
+[[Creating a Development Environment | Creating-a-Development-Environment]] <br/>
 [[Gradle and ShootOFF | Gradle-and-ShootOFF]] <br/>
 [[Creating Training Exercises | Creating-Training-Exercises]] <br/>
 
