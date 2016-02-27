@@ -147,6 +147,8 @@ Remove a button you added with `addShootOFFButton`. You only need to call this i
 
 `public static void playSound(File soundFile)`
 
+`public static void playSound(InputStream is)`
+
 `public static void playSounds(final List<File> soundFiles)`
 
 Play a `.wav` file or multiple `.wav` files one after another.
