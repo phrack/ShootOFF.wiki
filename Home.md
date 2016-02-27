@@ -25,7 +25,7 @@ Twitter: https://twitter.com/ShootOFF
 [[Creating a Development Environment | Creating-a-Development-Environment]] <br/>
 [[Gradle and ShootOFF | Gradle-and-ShootOFF]] <br/>
 [[Creating Training Exercises | Creating-Training-Exercises]] <br/>
-[[TutorialL Creating A Simple Training Exercise | Tutorial:-Creating-A-Simple-Training-Exercise]] <br/>
+[[Tutorial: Creating A Simple Training Exercise | Tutorial:-Creating-A-Simple-Training-Exercise]] <br/>
 
 ### Troubleshooting
 
