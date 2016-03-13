@@ -24,6 +24,7 @@ Twitter: https://twitter.com/ShootOFF
 ### Building and contributing
 [[Creating a Development Environment | Creating-a-Development-Environment]] <br/>
 [[Gradle and ShootOFF | Gradle-and-ShootOFF]] <br/>
+[[Basic Git and GitHub Usage | Basic-Git-and-GitHub-Usage]] <br/>
 [[Creating Training Exercises | Creating-Training-Exercises]] <br/>
 [[Tutorial: Creating a Simple Training Exercise | Tutorial:-Creating-a-Simple-Training-Exercise]] <br/>
 
