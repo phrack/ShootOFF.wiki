@@ -43,7 +43,7 @@ You can push changes on all branches with the following command:
 
 At this point, assuming there were new commits merged into your code, you will want to push to ensure that all of the updates you have in the local copy of the repository end up in your GitHub version.
 
-**F.** Create a pull request to get your changes into the official ShootOFF repository. After pushing, your changes are in you GitHub copy of the repository, but they are still not in the official repository where they will benefit everyone. To get your changes into the official repository, you need to ask us to pull commits from your GitHub copy of the repository. You do this by creating a pull request. Navigate to the main page for your GitHub version of the repository (https://github.com/YOUR-USERNAME/ShootOFF) and click the "New pull request" button:
+**F.** Create a pull request to get your changes into the official ShootOFF repository. After pushing, your changes are in your GitHub copy of the repository, but they are still not in the official repository where they will benefit everyone. To get your changes into the official repository, you need to ask us to pull commits from your GitHub copy of the repository. You do this by creating a pull request. Navigate to the main page for your GitHub version of the repository (url: `https://github.com/YOUR-USERNAME/ShootOFF`) and click the "New pull request" button:
 
 ![Pull Request Button](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/pull-request-start-review-button.png?raw=true)
 
