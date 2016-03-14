@@ -217,3 +217,7 @@ Now that our code is complete, we need to create a metadata file that will appea
     <shootoffExercise exerciseClass="com.shootoff.plugins.PistolIsometrics" />
 
 To create the JAR file run `gradle jar`. The JAR file will appear in build/lib. Place it in ShootOFF's `exercises` directory and start strengthening those muscles!
+
+If you want to make your exercise available to other users in the Exercise Manager, send us a pull request that adds a plugin tag for your exercise to the plugin metadata file:
+
+https://github.com/phrack/ShootOFF/blob/gh-pages/shootoff-plugins.xml
