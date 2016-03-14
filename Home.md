@@ -14,6 +14,7 @@ Twitter: https://twitter.com/ShootOFF
 [[Recording and Viewing Sessions| Recording-and-Viewing-Sessions]] <br/>
 [[Using the Projector Arena | Using-the-Projector-Arena]] <br/>
 [[Officially Supported Training Exercises | Officially-Supported-Training-Exercises]] <br/>
+[[Getting User-Created Exercises | Getting-User-Created-Exercises]] <br/>
 
 ### Using ShootOFF: Advanced
 
