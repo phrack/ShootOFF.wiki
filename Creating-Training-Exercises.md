@@ -30,6 +30,10 @@ If ShootOFF is run standalone `${shootoff.home}` is the current working director
 
 You can view example training exercise jar files in src/test/exercises in the main ShootOFF repository. Aside from Unknown.jar, which is not a valid ShootOFF exercise, the rest are copies of default exercises implemented as modular exercises.
 
+If you want other people to be able to install and use your packaged exercise from the [[Exercise Manager | Getting-User-Created-Exercises]], add a plugin tag for your exercise to the plugin metadata file:
+
+https://github.com/phrack/ShootOFF/blob/gh-pages/shootoff-plugins.xml
+
 ## Standard Exercise API
 
 The standard exercise API is implemented in `com.shootoff.plugins.TrainingExerciseBase`. [com.shootoff.plugins.ShootForScore](https://github.com/phrack/ShootOFF/blob/master/src/main/java/com/shootoff/plugins/ShootForScore.java) is a simple example of a standard exercise that you should consider altering to create your first exercise.
