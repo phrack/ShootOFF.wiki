@@ -34,6 +34,32 @@ You can use the projector arena on a TV or monitor by placing a sheer curtain (e
 
 You must use Java 8u40 or newer. Older versions do not include code ShootOFF requires.
 
+
+### Why doesn't ShootOFF work on my Mac?
+
+This is typically because a very old version of Java is configured as your system default. Here are the steps to troubleshoot this problem:
+
+A. Open the Terminal application and run this command: `/usr/libexec/java_home -V`.
+
+You should see similar output to the following:
+
+`Matching Java Virtual Machines (3): 
+1.8.0_74, x86_64: "Java SE 8" /Library/Java/JavaVirtualMachines/jdk1.8.0_74.jdk/Contents/Home 
+1.6.0_65-b14-468, x86_64: "Java SE 6" /Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home 
+1.6.0_65-b14-468, i386: "Java SE 6" /Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home`
+
+If you do not see the required Java version, then you need to download and install the latest version of Java from https://www.java.com/. Try ShootOFF again, as this should fix the problem if you simply didn't have the right version of Java installed. Otherwise, continue to step B.
+
+B. If you see required version of Java but ShootOFF still does not work, run this command in Terminal: `java -version`.
+
+If Java's version is not 1.8 or newer, your system is defaulting to an old JRE. Here is example output for a JRE that is too old to run ShootOFF:
+
+`java version "1.6.0_65"
+Java(TM) SE Runtime Environment (build 1.6.0_65-b14-468-11M4833)
+Java HotSpot(TM) 64-Bit Server VM (build 20.65-b04-468, mixed mode)`
+
+Set a modern version of Java by copying the path from an appropriate version as listed by the output of `/usr/libexec/java_home -V` into the following command, which you should run on the terminal: `export JAVA_HOME="COPIED_PATH_HERE"`. For example: `export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.8.0_74.jdk/Contents/Home"`.
+
 ### The chimes for diagnostic messages get annoying, can I turn them off?
 
 If the message has this icon next to it the chime is on for that specific message:
