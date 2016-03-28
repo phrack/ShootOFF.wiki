@@ -175,6 +175,11 @@ Example usage:
     if (newTarget.isPresent()) // do something with newTarget.get(). ... 
                                (or nothing, the target is displayed and usable anyway)
 
+
+You can add an @ to the front of the target file name to signal to the API that the target is actually a resource in a modular exercise:
+
+    Optional<Target> newTarget = super.addTarget(new File("@/targets/alien.target"), x, y);
+
 ***
 `public void showTextOnFeed(String message)`
 
