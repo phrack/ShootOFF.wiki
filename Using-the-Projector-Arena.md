@@ -55,9 +55,18 @@ You can add a background image by clicking Projector -> Background and selecting
 If auto calibration fails, you must manually calibrate the arena.  We suggest trying the autocalibration troubleshooting above before resorting to manual calibration. The basic manual calibration process is:
 
 1. Adjust your webcam so that the projection is as large as possible in the camera feed.
+
+![Projector Calibration](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/manualcalib-1.png?raw=true)
+
 2. Ensure the camera and the projection are square with each other.  The projection should be a perfect rectangle in the camera feed.
+
+![Projector Calibration](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/manualcalib-2.png?raw=true)
 3. Align the purple region over the projection by moving and resizing it the same way you would a target and hit Projector -> Stop Calibrating.
+
+![Projector Calibration](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/manualcalib-3.png?raw=true)
 
 You can hit Projector -> Calibrate if you need to calibrate again in the same session.
 
-![Projector Calibration](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/calibration.png?raw=true)
+(Optional) To verify alignment, you can enable shot markers with Projector -> Show shot markers.  If you then take shots at the projection and look at the ShootOFF camera feed, the dots from the shot markers in the arena should be covered by the shot markers in ShootOFF.  In the example below, the alignment is not perfect as most evident in the left two shots being off-center.
+
+![Projector Calibration](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/manualcalib-4.png?raw=true)
