@@ -19,8 +19,10 @@ Please carefully read the javadoc comments for each method your exercise must im
 
 An exercise should be contained in a single [jar file](https://en.wikipedia.org/wiki/JAR_%28file_format%29). ShootOFF will only recognize the jar as a plugin if it contains a configuration file named `shootoff.xml` at the root of the jar file. Here is an example shootoff.xml file:
 
-    <?xml version="1.0" encoding="UTF-8"?>
-    <shootoffExercise exerciseClass="com.shootoff.plugins.ShotScore" />
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<shootoffExercise exerciseClass="com.shootoff.plugins.ShotScore" />
+```
 
 At this time, there is only one interesting parameter to configure: the `exerciseClass`. The `exerciseClass` is essentially your exercises main class. This is the class that implements `com.shootoff.plugins.TrainingExercise` and contains the most important event-processing methods for any exercise.
 
@@ -40,120 +42,163 @@ The standard exercise API is implemented in `com.shootoff.plugins.TrainingExerci
 
 
 ***
-`public void getDelayedStartInterval(final DelayedStartListener listener)`
+```java
+public void getDelayedStartInterval(final DelayedStartListener listener)
+```
 
 Ask the user for a delayed start interval which can be used to pick a random delay for exercise rounds.
 
 Example usage:
 
-    public class YourExercise extends TrainingExerciseBase implements TrainingExercise, **DelayedStartListener** {
-        ...
-        super.getDelayedStartInterval(this);
-        ...
+```java
+public class YourExercise extends TrainingExerciseBase implements TrainingExercise, **DelayedStartListener** {
+        
+    ...
+    super.getDelayedStartInterval(this);
+    ...
 
-        @Override
-        public void updatedDelayedStartInterval(int min, int max) {
-            delayMin = min;
-            delayMax = max; 
-        }
+    @Override
+    public void updatedDelayedStartInterval(int min, int max) {
+        delayMin = min;
+        delayMax = max; 
+    }
 
-        ...
+    ...
 
-        final int randomDelay = new Random().nextInt((delayMax - delayMin) + 1) + delayMin;
+    final int randomDelay = new Random().nextInt((delayMax - delayMin) + 1) + delayMin;
+```
 
 ***
-`public void getParInterval(final ParListener listener)`
+```java
+public void getParInterval(final ParListener listener)
+```
 
 Similar to getDelayedStartInterval, but for retrieving a par interval.
 
 ***
-`public void addShotTimerColumn(String name, int width)`
+```java
+public void addShotTimerColumn(String name, int width)
+```
 
 Add a column to the shot timer table on the main ShootOFF window. ShootOFF keeps track of any columns you add and will automatically remove them when your exercise is destroyed.
 
 Example usage:
 
-    super.addShotTimerColumn("Round", 80);
+```java
+super.addShotTimerColumn("Round", 80);
+```
 
 ***
-`public void setShotTimerColumnText(final String name, final String value)`
+```java
+public void setShotTimerColumnText(final String name, final String value)
+```
 
 Set the text of an exercise-specific column (added with `addShotTimerColumn`) in the shot timer table on the main ShootOFF window.
 
 Example usage:
 
-    super.setShotTimerColumnText("Round", "1");
+```java
+super.setShotTimerColumnText("Round", "1");
+```
 
 ***
-`public void setShotTimerRowColor(final Color c)`
+```java
+public void setShotTimerRowColor(final Color c)
+```
 
 Set the background color for an row added to the shot timer table on the main ShootOFF window after this method is called. This is useful for visually separating data for different rounds.
 
 Example usage:
 
-    if (coloredRows) {
-        thisSuper.setShotTimerRowColor(Color.LIGHTGRAY);
-    } else {
-        // Set default background color
-        thisSuper.setShotTimerRowColor(null);
-    }
+```java
+if (coloredRows) {
+    thisSuper.setShotTimerRowColor(Color.LIGHTGRAY);
+} else {
+    // Set default background color
+    thisSuper.setShotTimerRowColor(null);
+}
+```
 
 ***
-`public void showTextOnFeed(String message)`
+```java
+public void showTextOnFeed(String message)
+```
 
 Show `message` in the top left corner of all webcam feeds. Any message is automatically removed when your exercise is destroyed.
 
 Example usage:
 
-    String message = String.format("red score: %d%ngreen score: %d", redScore, greenScore);
-    super.showTextOnFeed(message);
+```java
+String message = String.format("red score: %d%ngreen score: %d", redScore, greenScore);
+super.showTextOnFeed(message);
+```
 
 ***
-`public void clearShots()`
+```java
+public void clearShots()
+```
 
 Clear all shots that have been detected on all active webcam feeds.
 
 ***
-`public void reset()`
+```java
+public void reset()
+```
 
 Perform the same operation that occurs when the user hits the reset button (this clears all shots, resets shot detection filters, and resets whatever exercise is active.
 
 ***
-`public void pauseShotDetection(final boolean isPaused)`
+```java
+public void pauseShotDetection(final boolean isPaused)
+```
 
 Either enable or disable shot detection for all webcam feeds. It is useful to disable shot detection (e.g. `this.pauseShotDetection(true)` when you are intentionally making the user wait and do not want to process their shots.
 
 ***
-`public Button addShootOFFButton(final String text, final EventHandler<ActionEvent> eventHandler)`
+```java
+public Button addShootOFFButton(final String text, final EventHandler<ActionEvent> eventHandler)
+```
 
 Adds a button the right of the reset button on the main ShootOFF window. ShootOFF keeps track of the buttons you add and will automatically remove them when your exercise is destroyed.
 
-    this.pauseResumeButton = addShootOFFButton(PAUSE, (event) -> {
-        Button pauseResumeButton = (Button) event.getSource();
-            if (PAUSE.equals(pauseResumeButton.getText())) {
-                pauseResumeButton.setText("Resume");
-                repeatExercise = false;
-                pauseShotDetection(true);
-            } else {
-                pauseResumeButton.setText(PAUSE);
-                repeatExercise = true;
-                executorService.schedule(new SetupWait(), RESUME_DELAY, TimeUnit.SECONDS);
-            }
-    });
+```java
+this.pauseResumeButton = addShootOFFButton(PAUSE, (event) -> {
+    Button pauseResumeButton = (Button) event.getSource();
+    if (PAUSE.equals(pauseResumeButton.getText())) {
+        pauseResumeButton.setText("Resume");
+        repeatExercise = false;
+        pauseShotDetection(true);
+    } else {
+        pauseResumeButton.setText(PAUSE);
+        repeatExercise = true;
+        executorService.schedule(new SetupWait(), RESUME_DELAY, TimeUnit.SECONDS);
+    }
+});
+```
 
 ***
-`public void removeShootOFFButton(final Button exerciseButton)`
+```java
+public void removeShootOFFButton(final Button exerciseButton)
+```
 
 Remove a button you added with `addShootOFFButton`. You only need to call this if you are intentionally removing a button before the destroy event. ShootOFF will automatically remove any button you added when your exercise is destroyed.
 
 ***
-`public static void playSound(String soundFilePath)`
+```java
+public static void playSound(String soundFilePath)
+```
 
-`public static void playSound(File soundFile)`
+```java
+public static void playSound(File soundFile)
+```
 
-`public static void playSound(InputStream is)`
+```java
+public static void playSound(InputStream is)
+```
 
-`public static void playSounds(final List<File> soundFiles)`
+```java
+public static void playSounds(final List<File> soundFiles)
+```
 
 Play a `.wav` file or multiple `.wav` files one after another.
 
@@ -162,64 +207,97 @@ Play a `.wav` file or multiple `.wav` files one after another.
 The projector-only exercise API is implemented in `com.shootoff.plugins.ProjectorTrainingExerciseBase`. [com.shootoff.plugins.ShootDontShoot](https://github.com/phrack/ShootOFF/blob/main/src/main/java/com/shootoff/plugins/ShootDontShoot.java) is a simple example of a projector-only exercise that you should consider altering to create your first exercise.
 
 ***
-`public Optional<Target> addTarget(File target, final double x, final double y)`
+```java
+public Optional<Target> addTarget(File target, final double x, final double y)
+```
 
 Add a target to the projector arena at a specific coordinate. ShootOFF will automatically remove any targets you added when your exercise is destroyed.
 
 Example usage:
 
-    int x = rng.nextInt(((int) super.getArenaWidth() - 100) + 1) + 0;
-    int y = rng.nextInt(((int) super.getArenaHeight() - 100) + 1) + 0;
-    
-    Optional<Target> newTarget = super.addTarget(new File("targets/shoot_dont_shoot/shoot.target"), x, y);
-    if (newTarget.isPresent()) // do something with newTarget.get(). ... 
-                               (or nothing, the target is displayed and usable anyway)
+```java
+int x = rng.nextInt(((int) super.getArenaWidth() - 100) + 1) + 0;
+int y = rng.nextInt(((int) super.getArenaHeight() - 100) + 1) + 0;
+
+Optional<Target> newTarget = super.addTarget(new File("targets/shoot_dont_shoot/shoot.target"), x, y);
+if (newTarget.isPresent()) // do something with newTarget.get(). ... 
+                           (or nothing, the target is displayed and usable anyway)
+```
 
 
 You can add an @ to the front of the target file name to signal to the API that the target is actually a resource in a modular exercise:
 
-    Optional<Target> newTarget = super.addTarget(new File("@/targets/alien.target"), x, y);
+```java
+Optional<Target> newTarget = super.addTarget(new File("@/targets/alien.target"), x, y);
+```
 
 ***
-`public void showTextOnFeed(String message)`
+```java
+public void showTextOnFeed(String message)
+```
 
-`public void showTextOnFeed(String message, boolean showOnArena)`
+```java
+public void showTextOnFeed(String message, boolean showOnArena)
+```
 
-`public void showTextOnFeed(String message, int x, int y, Color backgroundColor, Color textColor, Font font)`
+```java
+public void showTextOnFeed(String message, int x, int y, Color backgroundColor, Color textColor, Font font)
+```
 
 Show a message on all webcam feeds and the arena, all webcam feeds and not the arena, or all webcam feeds and the arena with a custom location, color, and font configuration for the message on the arena. Once location, colors, and fonts are set for an arena message they will continue to be used by `showTextOnFeed` versions that do not set them for the duration of the exercise's session.
 
 Example usage:
 
-    super.showTextOnFeed("left score: 0\nright score: 0", 50, 100, Color.NAVY, Color.YELLOW, 
-        new Font(Font.getDefault().getFamily(), 20));
+```java
+super.showTextOnFeed("left score: 0\nright score: 0", 50, 100, Color.NAVY, Color.YELLOW, 
+    new Font(Font.getDefault().getFamily(), 20));
+```
 
 ***
-`public void removeTarget(Target target)`
+```java
+public void removeTarget(Target target)
+```
 
 Remove a target you added with `addTarget`. This is not required unless you need to remove a target before the destroy event occurs for your exercise.
 
 Example usage:
 
-    super.removeTarget(newTarget.get());
+```java
+super.removeTarget(newTarget.get());
+```
 
 ***
-`public void setArenaBackground(LocatedImage background)`
+```java
+public void setArenaBackground(LocatedImage background)
+```
 
 Set the background of the projector arena to an image that is either a file on the filesystem or a JAR resource. GIF or PNG is preferred because JPG can be flaky with JavaFX.
 
 Example usage:
 
-    super.setArenaBackground(new LocatedImage(new File("images/some_image.png").toURI().toString()));
+```java
+super.setArenaBackground(new LocatedImage(new File("images/some_image.png").toURI().toString()));
 
-    String resourceFilename = "/arena/backgrounds/hickok45_autumn.gif";
-    InputStream is = this.getClass().getClassLoader().getResourceAsStream(resourceFilename);
-    LocatedImage img = new LocatedImage(is, resourceFilename);
-    super.setArenaBackground(img);
+String resourceFilename = "/arena/backgrounds/hickok45_autumn.gif";
+InputStream is = this.getClass().getClassLoader().getResourceAsStream(resourceFilename);
+LocatedImage img = new LocatedImage(is, resourceFilename);
+super.setArenaBackground(img);
+```
 
 ***
-`public double getArenaWidth()`
+```java
+public double getArenaWidth()
+```
 
-`public double getArenaHeight()`
+```java
+public double getArenaHeight()
+```
 
 Get the projector arena's current dimensions. This is useful if you need to place a target or image on the arena in a specific and visible location.
+
+***
+```java
+public List<Target> setCourse(File courseFile)
+```
+
+Remove all targets on the and replace them with targets loaded from `courseFile`.
