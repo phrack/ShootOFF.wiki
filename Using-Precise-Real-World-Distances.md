@@ -1,4 +1,4 @@
-ShootOFF supports displaying targets at precise real-world sizes.  This feature is called perspective projection.  Distance perspective can scale a target to the appropriate size to mimic both its physical counterpart and physical distance.
+ShootOFF supports displaying targets at precise real-world sizes.  This feature is called perspective projection.  Distance perspective can scale a target to the appropriate size to mimic both its physical counterpart and physical distance.  This feature is not available in the release version of ShootOFF currently.
 
 # Requirements for perspective projection
 
