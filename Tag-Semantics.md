@@ -1,8 +1,16 @@
-Tags provide meaning to targets and target regions, which allow ShootOFF to do interesting things when a specific region is shot. You can add as many tags as you'd like to target regions in the [[Target Editor | Creating-A-Virtual-Target]]. Tags can be broadly classified in one of three categories: general tags, training exercise tags, and command tags.
+Tags provide meaning to targets and target regions, which allow ShootOFF to do interesting things when a specific region is shot. You can add as many tags as you'd like to either the target or specific target regions in the [[Target Editor | Creating-A-Virtual-Target]]. Tags can be broadly classified in one of four categories: target tags, target region tags, training exercise tags, and command tags. The latter three categories only apply to target regions.
 
-### General Tags
+### Target Tags
 
-General tags always apply as long as the target is on a canvas other than the target editor's canvas. The following tags can be used:
+Target tags provide metadata for the target as a whole that ShootOFF can act on. The following tags have existing meanings to ShootOFF:
+
+* defaultPerceivedWidth:width in millimeters -- sets default real world width of the target so that it may automatically resized on the projector arena when cameras that work with [perspective](Using-Precise-Real-World-Distances) are in use. (Added in 3.8)  
+* defaultPerceivedHeight:height in millimeters -- sets default real world height of the target so that it may automatically resized on the projector arena when cameras that work with [perspective](Using-Precise-Real-World-Distances) are in use. (Added in 3.8)
+* defaultDistances:distance in millimeters -- sets default real world distance from the shooter of the target so that it may automatically resized on the projector arena when cameras that work with [perspective](Using-Precise-Real-World-Distances) are in use. (Added in 3.8)
+
+### Target Region Tags
+
+Target region tags always apply as long as the target is on a canvas other than the target editor's canvas. The following tags can be used:
 
 * name:region_name (e.g. name:pepper_popper) -- gives the region a name that can be used to refer to it in command tags. (Added in 2.0)
 * visible:true or false -- if false, the region is not shown. (Added in 2.0)
