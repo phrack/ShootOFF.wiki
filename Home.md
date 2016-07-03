@@ -13,6 +13,7 @@ Twitter: https://twitter.com/ShootOFF
 [[Shot Timer|shot-timer]] <br/>
 [[Recording and Viewing Sessions| Recording-and-Viewing-Sessions]] <br/>
 [[Using the Projector Arena | Using-the-Projector-Arena]] <br/>
+[[Using Precise Real World Distances | Using-Precise-Real-World-Distances]] <br/>
 [[Officially Supported Training Exercises | Officially-Supported-Training-Exercises]] <br/>
 [[Getting User-Created Exercises | Getting-User-Created-Exercises]] <br/>
 
