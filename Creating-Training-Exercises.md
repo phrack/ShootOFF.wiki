@@ -301,3 +301,39 @@ public List<Target> setCourse(File courseFile)
 ```
 
 Remove all targets on the and replace them with targets loaded from `courseFile`.
+
+***
+```java
+public boolean isPerspectiveInitialized()
+```
+
+```java
+public boolean setTargetDistance(Target target, int currentRealWidth, int currentRealHeight,
+			int currentRealDistance, int desiredDistance)
+```
+
+Detetermine whether or not perspective projection was successfully initialized and resize a target to appear as if it is `desiredDistance` millimeters away. Setting the target distance assumes you know what its current width and height are on the projection and its current "apparent" distance all in millimeters. You will likely not know the target's current dimensions and distances unless the target file contains default width, height, and distance data or you are give the target default dimenions. You can give a target defaults at run time by setting `currentRealWidth` and `currentRealHeight` to your desired defaults and setting `currentRealDistance` and `desiredDistance` to the value you want as the target's default distance.
+
+Example usage:
+
+```java
+if (!isPerspectiveInitialized()) {
+    // Show the user an error that this exercise can't work
+    // because perspective isn't initialized and link them to
+    // https://github.com/phrack/ShootOFF/wiki/Using-Precise-Real-World-Distances
+}
+
+// ...
+
+if (target.tagExists(Target.TAG_CURRENT_PERCEIVED_WIDTH)
+		&& target.tagExists(Target.TAG_CURRENT_PERCEIVED_HEIGHT)
+		&& target.tagExists(Target.TAG_CURRENT_PERCEIVED_DISTANCE)) {
+
+	int width = Integer.parseInt(target.getTag(Target.TAG_CURRENT_PERCEIVED_WIDTH));
+	int height = Integer.parseInt(target.getTag(Target.TAG_CURRENT_PERCEIVED_HEIGHT));
+	int distance = Integer.parseInt(target.getTag(Target.TAG_CURRENT_PERCEIVED_DISTANCE));
+
+        // Put the target a meter farther out than it is now
+        setTargetDistance(width, height, distance, distance + 1000 /* mm */);
+}
+```
