@@ -21,7 +21,7 @@ There are requirements that must be met for perspective projection to work, othe
 
     Assuming at least one of the points above is known, ShootOFF can calcuate the other point by detecting a perspective calibration pattern while auto-calibrating the arena. To meet this requirement, print out*[PerspectiveCalibrationPattern.pdf](https://github.com/phrack/ShootOFF/raw/master/targets/PerspectiveCalibrationPattern.pdf), which can be found in ShootOFF's targets directory, on a standard US Letter 8.5" x 11" piece of paper **with 1/4" margins** and place it in view of the camera but outside the projection area in landscape (as opposed to portrait). See the image below for an example of proper pattern placement. When detected, this paper gives ShootOFF a reference to a known size. We do not have an option for any other paper size, such as A4. If we receive enough requests for supporting A4, we will consider it.
 
-(Note: Print the pattern in Adobe Acrobat or Reader by selecting "Actual size" in the print dialog.  This will set the correct margins.)
+    (Note: Print the pattern in Adobe Acrobat or Reader by selecting "Actual size" in the print dialog.  This will set the correct margins.)
 
     ![Pattern placement for perspective calibration](https://raw.githubusercontent.com/phrack/ShootOFF/gh-pages/wiki_images/perspective_pattern_placement.png)
 
