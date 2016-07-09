@@ -228,7 +228,7 @@ if (newTarget.isPresent()) // do something with newTarget.get(). ...
 You can add an @ to the front of the target file name to signal to the API that the target is actually a resource in a modular exercise:
 
 ```java
-Optional<Target> newTarget = super.addTarget(new File("@/targets/alien.target"), x, y);
+Optional<Target> newTarget = super.addTarget(new File("@clays/Clay_right.target"), x, y);
 ```
 
 ***
