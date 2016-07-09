@@ -278,7 +278,7 @@ Example usage:
 ```java
 super.setArenaBackground(new LocatedImage(new File("images/some_image.png").toURI().toString()));
 
-String resourceFilename = "/arena/backgrounds/hickok45_autumn.gif";
+String resourceFilename = "background/shotgun_range.gif";
 InputStream is = this.getClass().getClassLoader().getResourceAsStream(resourceFilename);
 LocatedImage img = new LocatedImage(is, resourceFilename);
 super.setArenaBackground(img);
