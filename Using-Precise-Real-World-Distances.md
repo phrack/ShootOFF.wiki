@@ -12,6 +12,7 @@ There are requirements that must be met for perspective projection to work, othe
 ------------- | ------------- |
 | Logitech c270  | 1280x720, 800x600, 640x480  |
 | Logitech c920  | 1280x720  |
+| Microsoft LifeCam HD-300  | 640x480  |
 
 1. **The distance between the camera and the projection screen**
 
