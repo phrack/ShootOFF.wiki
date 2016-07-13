@@ -9,7 +9,7 @@ Clicking one of the listed targets automatically adds the target to the webcam f
 You can add as many virtual targets as you want, including copies of a target already on the webcam feed. If you click a virtual target on the webcam feed you can perform the following operations on it:
 
 * Move the target: left click and drag to move it to a new location or use the arrow keys on your keyboard (hold to move faster)
-* Scale the target: align your cursor with an extreme edge on the target until the cursor changes to resize arrows then click and drag or hold shift while hitting the arrow keys on your keyboard (hold to scale faster)
+* Scale the target: align your cursor with an extreme edge on the target until the cursor changes to resize arrows then click and drag or hold shift while hitting the arrow keys on your keyboard (hold to scale faster). You can make a target bigger or smaller proportionally by holding Ctrl + Shift + Up or Ctrl + Shift + Down respectively.
 * Delete the target: hit the delete key on your keyboard
 
 The selected target's regions have a gold outline:
