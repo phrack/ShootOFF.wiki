@@ -6,7 +6,7 @@ Target tags provide metadata for the target as a whole that ShootOFF can act on.
 
 * defaultPerceivedWidth:width in millimeters -- sets default real world width of the target so that it may automatically resized on the projector arena when cameras that work with [perspective](Using-Precise-Real-World-Distances) are in use. (Added in 3.8)  
 * defaultPerceivedHeight:height in millimeters -- sets default real world height of the target so that it may automatically resized on the projector arena when cameras that work with [perspective](Using-Precise-Real-World-Distances) are in use. (Added in 3.8)
-* defaultDistances:distance in millimeters -- sets default real world distance from the shooter of the target so that it may automatically resized on the projector arena when cameras that work with [perspective](Using-Precise-Real-World-Distances) are in use. (Added in 3.8)
+* defaultDistance:distance in millimeters -- sets default real world distance from the shooter of the target so that it may automatically resized on the projector arena when cameras that work with [perspective](Using-Precise-Real-World-Distances) are in use. (Added in 3.8)
 
 ### Target Region Tags
 
