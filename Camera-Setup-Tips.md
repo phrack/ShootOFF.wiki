@@ -1,4 +1,4 @@
-A video demonstrating a typical projection setup is available on our Youtube channel: https://www.youtube.com/watch?v=0CCFZWU06hA
+A video demonstrating a typical projection setup is available on our Youtube channel: https://www.youtube.com/watch?v=0CCFZWU06hA. We also have a video with tips to configure your camera to maximize FPS: https://www.youtube.com/watch?app=desktop&persist_app=1&v=BVl6SyhFZcI.
 
 * Try to place the camera in front of the shooter and 5-7 feet from the target. The camera will sense light changes whenever the shooter moves if it is to the side or to the side and behind. These light changes can make ShootOFF's noise filters less reliable.
 * Light sources should be normal: comfortable for the human eye.  Any lighting sources should be casting consistent shadows that do not move. A light behind the shooter will make the filters less reliable if the shooter is moving. Similarly, a light on a ceiling fan will make the filters less reliable if the fan is on.
