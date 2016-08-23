@@ -1,10 +1,20 @@
-### What webcam should I buy?
+### What webcam should I buy? <a name="standard_webcam"></a>
 
 We recommend you use either the Logitech c270 (http://www.amazon.com/Logitech-Webcam-Widescreen-Calling-Recording/dp/B004FHO5Y6/) or the Microsoft LifeCam HD-3000 (http://www.amazon.com/Microsoft-LifeCam-HD-3000-Webcam-T3H-00011/dp/B008ZVRAQS/). You can use other webcams, but some cameras compress the video from the camera before video frames are sent to your computer. This compression can remove details like your shots before software gets a chance to look for them. This is the most common problem people have using ShootOFF.
 
 We are currently researching higher-end cameras to recommend, but this takes time because we are trying to find a camera that is ultra-high FPS<sup>1</sup>, with ultra-high quality video, and that we can reliably control from software in Windows, Linux, and Mac OS X. 
 
 <sup>1</sup>Most off-the-shelf cameras top out at 30 FPS, but >= 120 FPS tends to be required to reliably detect shots for high-end trainers that use recoil.
+
+### What do I do if my webcam does not work?
+
+Are you using one of the cameras <a href="#standard_webcam">recommended above</a>? The simple answer is that if you are, you should contact us, preferrably on [reddit](https://www.reddit.com/r/ShootOFF/). If you are not using a recommended camera, you are out of luck unless you are technical enough to troubleshoot it yourself.
+
+The more technical answer is we don't write code to make ShootOFF work with specific cameras. We are not experts in camera drivers and likely do not have a specific answer for you. ShootOFF uses OpenCV (Sarxos webcam-capture from 3.0-3.7.1) to capture video feeds from cameras. OpenCV will use whatever [UVC](https://en.wikipedia.org/wiki/USB_video_device_class) driver is installed on your system that is appropriate for the camera if one is available. If no driver is available for the camera (very common for the PS3eye!) the camera will not work. If the UVC driver is broken or OpenCV has a bug that makes it not cooperate well with that camera, you are out of luck. You could try any of the following options, all of which have been known to work in various circumstances:
+
+- Install the manufacturer's driver or update the driver/video subsystem on your platform (e.g. v4l on Linux).
+- Install a different version of OpenCV and ensure it appears in LD_LIBRAR_PATH (Linux), DYLD_LIBRARY_PATH (Mac), or simply your PATH (Windows).
+- Try a different operating system. Some cameras work on Windows but not Linux and vice versa.
 
 ### What projector should I buy?
 
