@@ -13,7 +13,7 @@ Are you using one of the cameras <a href="#standard_webcam">recommended above</a
 The more technical answer is we don't write code to make ShootOFF work with specific cameras. We are not experts in camera drivers and likely do not have a specific answer for you. ShootOFF uses OpenCV (Sarxos webcam-capture from 3.0-3.7.1) to capture video feeds from cameras. OpenCV will use whatever [UVC](https://en.wikipedia.org/wiki/USB_video_device_class) driver is installed on your system that is appropriate for the camera if one is available. If no driver is available for the camera (very common for the PS3eye!) the camera will not work. If the UVC driver is broken or OpenCV has a bug that makes it not cooperate well with that camera, you are out of luck. Our recommended cameras are recommended because they work well, they are cheap, and they are the best selling cameras out there and therefore are extremely likely to work on all systems ShootOFF supports. You could try any of the following options, all of which have been known to work in various circumstances:
 
 - Install the manufacturer's driver or update the driver/video subsystem on your platform (e.g. v4l on Linux).
-- Install a different version of OpenCV and ensure it appears in LD_LIBRAR_PATH (Linux), DYLD_LIBRARY_PATH (Mac), or simply your PATH (Windows).
+- Install a different version of OpenCV and ensure it appears in LD_LIBRARY_PATH (Linux), DYLD_LIBRARY_PATH (Mac), or simply your PATH (Windows).
 - Try a different operating system. Some cameras work on Windows but not Linux and vice versa.
 
 ### What projector should I buy?
