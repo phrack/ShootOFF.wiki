@@ -12,15 +12,17 @@ There are requirements that must be met for perspective projection to work, othe
 ------------- | ------------- |
 | Logitech c270  | 1280x720, 800x600, 640x480  |
 | Logitech c920  | 1280x720  |
-| Microsoft LifeCam HD-300  | 640x480  |
+| Microsoft LifeCam HD-3000  | 640x480  |
+
+**Note that the default resolution for ShootOFF is 640x480, with the exception of the Logitech c920 at 1280x720.  Any of these cameras should work with perspective projection without any configuration changes**
 
 1. **The distance between the camera and the projection screen**
 
-   This distance, if given by the user, must be accurate to within a several millimeters (1/4") for precise perspective projection. A soft tape measure is recommended.
+   This distance, if given by the user, must be accurate to within several millimeters (1/4") for precise perspective projection. A soft tape measure is recommended.
 
 1. **A paper perspective calibration pattern placed on the projection surface (e.g. screen) before arena calibration**
 
-    Assuming at least one of the points above is known, ShootOFF can calcuate the other point by detecting a perspective calibration pattern while auto-calibrating the arena. To meet this requirement, print out [PerspectiveCalibrationPattern.pdf](https://github.com/phrack/ShootOFF/raw/master/targets/PerspectiveCalibrationPattern.pdf), which can be found in ShootOFF's targets directory, on a standard US Letter 8.5" x 11" piece of paper **with 1/4" margins** and place it in view of the camera but outside the projection area in landscape (as opposed to portrait). See the image below for an example of proper pattern placement. When detected, this paper gives ShootOFF a reference to a known size. We do not have an option for any other paper size, such as A4. If we receive enough requests for supporting A4, we will consider it.
+    Assuming at least one of the points above is known, ShootOFF can calculate the other point by detecting a perspective calibration pattern while auto-calibrating the arena. To meet this requirement, print out [PerspectiveCalibrationPattern.pdf](https://github.com/phrack/ShootOFF/raw/master/targets/PerspectiveCalibrationPattern.pdf), which can be found in ShootOFF's targets directory, on a standard US Letter 8.5" x 11" piece of paper **with 1/4" margins** and place it in view of the camera but outside the projection area in landscape (as opposed to portrait). See the image below for an example of proper pattern placement. When detected, this paper gives ShootOFF a reference to a known size. We do not have an option for any other paper size, such as A4. If we receive enough requests for supporting A4, we will consider it.
 
     (Note: Print the pattern in Adobe Acrobat or Reader by selecting "Actual size" in the print dialog.  This will set the correct margins.)
 
@@ -32,7 +34,7 @@ There are requirements that must be met for perspective projection to work, othe
 
 Some targets (e.g. IPSC, ISSF, and USPSA) contain default dimensions and distances. These targets will be automatically resized to their default size when placed on the projector arena after auto-calibration (assuming auto-calibration succeeded in initializing perspective projection with the points listed above). Any targets placed on the arena before auto-calibration will also be automatically resized to their default dimensions after auto-calibration completes.
 
-To manually set a target's distance, right click a target on the arena and click "Set Target Distance". This will open up a settings dialog for the target as depicted below, unless perspective projection was not initialized correctly. If perspective projection was not initalized correctly you will get an error message telling you what to do. All data points are in millimeters and must be filled in.
+To manually set a target's distance, right click a target on the arena and click "Set Target Distance". This will open up a settings dialog for the target as depicted below, unless perspective projection was not initialized correctly. If perspective projection was not initialized correctly you will get an error message telling you what to do. All data points are in millimeters and must be filled in.
 
 ![Target distance settings dialog](https://github.com/phrack/ShootOFF/raw/gh-pages/wiki_images/target_distance_settings.png)
 
