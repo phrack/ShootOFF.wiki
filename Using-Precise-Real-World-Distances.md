@@ -14,7 +14,7 @@ There are requirements that must be met for perspective projection to work, othe
 | Logitech c920  | 1280x720  |
 | Microsoft LifeCam HD-3000  | 640x480  |
 
-**Note that the default resolution for ShootOFF is 640x480, with the exception of the Logitech c920 at 1280x720.  Any of these cameras should work with perspective projection without any configuration changes**
+    _Note that the default resolution for ShootOFF is 640x480, with the exception of the Logitech c920 at 1280x720.  Any of these cameras should work with perspective projection without any configuration changes_
 
 1. **The distance between the camera and the projection screen**
 
