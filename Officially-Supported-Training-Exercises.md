@@ -60,7 +60,7 @@ Description: This exercise randomly moves shoot (gray ring) and don't shoot (red
 
 Added in ShootOFF 2.1
 
-Description: This exercise only works on the projector arena and is intended to be used with a friend. Add a dueling tree to the projector arena, assign a side to each participant, then start shooting plates on your side of the tree. When you have shot all of the plates on your side to the other side you will receive a point. A new round will automatically start after 5 seconds.
+Description: This exercise only works on the projector arena and is intended to be used with a friend. Add a dueling tree to the projector arena and assign a side to each participant. After five seconds a beep will be heard, this is your signal to start shooting plates on your side of the tree. When you have shot all of the plates on your side to the other side you will hear a beep and receive a point. A new round will automatically start after 5 seconds, also signaled with a beep.
 
 # Shoot Don't Shoot
 
