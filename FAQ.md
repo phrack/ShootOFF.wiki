@@ -103,8 +103,10 @@ We are planning to port the GUI to tablet devices to control the backend (the pa
 
 ### I have an idea, can you implement it?
 
-People have mentioned a lot of really cool ideas to us that have not made any version's roadmap because we are currently more interested in maturing the basic features of ShootOFF and in growing the user and contributor base. If you'd like to take a shot at implementing your idea, pull requests are always welcome and we're happy to help as long as you are seriously contributing. Here are examples of cool ideas we've received:
+We are always interested in hearing interesting ideas, but we can make no guarantees we will implement them. We tend to implement ideas relatively quickly if they fall into one of three categories:
 
-* Use the edge detection algorithms available in OpenCV to automatically line up targets on the webcam feed and draw initial target regions in the target editor.
-* Present additional diagnostic information to help a shooter with their trigger pull.
-* Use speech-to-text to allow the user to call out common ShootOFF commands (e.g. reset).
+1. The idea is of obvious and immediate value in our own lives. Sorry, we don't get paid to work on ShootOFF, thus we are unlikely to drop everything for your idea even within a few months of receiving it unless it's of clear value in our own lives.
+2. The idea is of obvious and immediate value to ShootOFF users in general and does not take more than ~2 hours to implement. On the other hand, if the idea takes days to implement or only supports some very narrow use case we know most ShootOFF users are not interested in, we likely won't get to it even if we understand why you think it's cool.
+3. The idea is one we planned to implement in the future anyway, but your suggestion has motivated us to do it sooner.
+
+Please do not be offended if we are not as excited by your idea as you are. Some of us have spent 3+ years working on ShootOFF at this point. We might have thought of your idea already or even if we didn't we may realize why it's extremely complicated to implement.
