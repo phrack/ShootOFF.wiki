@@ -34,15 +34,19 @@ There are requirements that must be met for perspective projection to work, othe
 
 Some targets (e.g. IPSC, ISSF, and USPSA) contain default dimensions and distances. These targets will be automatically resized to their default size when placed on the projector arena after auto-calibration (assuming auto-calibration succeeded in initializing perspective projection with the points listed above). Any targets placed on the arena before auto-calibration will also be automatically resized to their default dimensions after auto-calibration completes.
 
-To manually set a target's distance, right click a target on the arena and click "Set Target Distance". This will open up a settings dialog for the target as depicted below, unless perspective projection was not initialized correctly. If perspective projection was not initialized correctly you will get an error message telling you what to do. All data points are in millimeters and must be filled in.
+To manually set a target's distance, select the target on the arena tab. This will open up a settings pane at the bottom of the main ShootOFF window as depicted below, unless perspective projection was not initialized correctly. If perspective projection was not initialized correctly you will get an error message telling you what to do. All data points are in millimeters and must be filled in.
 
 ![Target distance settings dialog](https://github.com/phrack/ShootOFF/raw/gh-pages/wiki_images/target_distance_settings.png)
 
 The data points have the following meanings:
 
 A. **Shooter distance (mm)** -- how far the shooter is from the projection (e.g. the wall, screen, etc. that the projector's image appears on). The shooter may move during the exercise, thus you may want to just set this to where the shooter starts.
+
 B. **Camera distance (mm)** -- how far the camera is from the projection (e.g. the wall, screen, etc. that the projector's image appears on). _Generally, you should not change this value unless the camera is moved, but even then we suggest you just recalibrate with the perspective pattern as shown above._
+
 C. **Target distance (mm)** -- initially shows the current distance of the target from the shooter, but should be set to the distance you want the target to appear at. **Assuming you auto-calibrated with the perspective pattern and are using targets with a default width, height, and distance, this is the only value you should typically need to change.**
+
 D. **Target width (mm)** -- the current real-world width of the target. _Generally, you should not change this value unless it needs to be set because there is no default for the target being configured._
+
 E. **Target height (mm)** -- the current real-world height of the target. _Generally, you should not change this value unless it needs to be set because there is no default for the target being configured._
 
