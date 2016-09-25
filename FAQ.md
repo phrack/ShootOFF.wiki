@@ -2,9 +2,7 @@
 
 We recommend you use either the Logitech c270 (http://www.amazon.com/Logitech-Webcam-Widescreen-Calling-Recording/dp/B004FHO5Y6/) or the Microsoft LifeCam HD-3000 (http://www.amazon.com/Microsoft-LifeCam-HD-3000-Webcam-T3H-00011/dp/B008ZVRAQS/). You can use other webcams, but some cameras compress the video from the camera before video frames are sent to your computer. This compression can remove details like your shots before software gets a chance to look for them. This is the most common problem people have using ShootOFF.
 
-We are currently researching higher-end cameras to recommend, but this takes time because we are trying to find a camera that is ultra-high FPS<sup>1</sup>, with ultra-high quality video, and that we can reliably control from software in Windows, Linux, and Mac OS X. 
-
-<sup>1</sup>Most off-the-shelf cameras top out at 30 FPS, but >= 120 FPS tends to be required to reliably detect shots for high-end trainers that use recoil.
+We have found and integrated support for a high end camera we can control reliably from multiple operating systems and that achieves a very high FPS consistently. We are currently not advertising this camera from its vendor because it is a speciality product. We are communicating with the vendor to see what we can do for non-technical users. If you are a very technical user, get in contact with us if you want to learn the camera's make and model.
 
 ### What do I do if my webcam does not work?
 
