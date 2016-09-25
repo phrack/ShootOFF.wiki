@@ -35,7 +35,8 @@ Twitter: https://twitter.com/ShootOFF
 [[FAQ | FAQ]] <br/>
 [[Automatic Error Reporting | Automatic-Error-Reporting]] <br/>
 [[How Shot Detection Works | How-Shot-Detection-Works]] <br/>
-[[Debugging Shot Detection | Debugging-Shot-Detection]]
+[[Debugging Shot Detection | Debugging-Shot-Detection]] <br/>
+[[Setting up a PS3Eye on Windows | PS3Eye]]
 
 ### Additional Information
 
