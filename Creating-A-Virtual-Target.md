@@ -1,4 +1,4 @@
-You can create a virtual target by clicking Target -> Create Target... Doing so will open the Target Editor which will be showing a snapshot from the camera feed that was taken the same time the editor window was shown. It is recommended that you have a paper copy of the target you want to draw taped flat against the wall with your webcam pointed squarely at it before opening the target editor.
+You can create a virtual target by clicking Target -> Create Target on the main ShootOFF window. Doing so will open the Target Editor which will be showing a snapshot from the camera feed that was taken the same time the editor window was shown. It is recommended that you have a paper copy of the target you want to draw taped flat against the wall with your webcam pointed squarely at it before opening the target editor. Alternatively, you can set your own background for the editor after it is opened by clicking the picture button to the right of the save button on the editor toolbar.
 
 ![The target editor showing two shapes, with one selected and having tags edited.](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/target_editor.png?raw=true)
 
@@ -14,4 +14,4 @@ In the target editor you can add target regions by clicking one of the shape but
 
 If you are in the arbitrary polygon drawing mode you can add a vertex by left clicking. A temporary line will be drawn between the last vertex you added and your current cursor position to show you where an edge will be drawn if you left click to add another vertex. Hitting ctrl + z will remove the last vertex you added. You complete the polygon you are drawing by right clicking, which will add it as a new region to the target you are drawing. You may only draw regular polygons, which means they must have more than 2 points and they must be a closed shape.
 
-After finishing your new target, be sure to save it with a descriptive name. Targets are automatically added to the Add Target and Edit Target menus on the main ShootOFF window as soon as they are saved.
+After finishing your new target, be sure to save it with a descriptive name. Targets are automatically added to the Add Target and Edit Target slides as soon as they are saved.
