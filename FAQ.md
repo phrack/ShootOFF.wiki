@@ -99,9 +99,7 @@ ShootOFF's core currently supports multiple resolutions. However, we do not let 
 
 ### Will ShootOFF be ported to mobile?
 
-It's possible this might be easy to do via [JavaFXPorts](http://javafxports.org), but here are considerations for porting manually:
-
-The ShootOFF backend is already mostly compatible with Android. However, Android's version of Java is stale (it's missing features found in Java 8) and it does not currently support JavaFX. As a result, manually porting to Android would require someone to port the code to an older version of Java and create a mobile GUI. While none of this is technically difficult and ShootOFF is not far from the mark, we currently do not have a volunteer that is willing to do it. 
+We are planning to port the GUI to tablet devices to control the backend (the part that detects shots and injects them into the virtual world you see from a webcam feed). This is why we made the GUI touch friendly in 3.9. Our ultimate goal is to have the backend running on a single board computer such as the Raspberry Pi while you control the system from a tablet. This will provide the mobility improvements people are looking for when they ask about phone support without compromising performance. Due to performance concerns, it is extremely unlikely we will attempt to make the full ShootOFF system work on phones or tablets any time soon.
 
 ### I have an idea, can you implement it?
 
