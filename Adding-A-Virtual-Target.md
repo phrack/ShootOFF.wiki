@@ -1,3 +1,7 @@
+[![View a brief video tutorial here](http://img.youtube.com/vi/3oT4OgYqvMQ/0.jpg)](https://www.youtube.com/watch?v=3oT4OgYqvMQ)
+
+**Click the preview above for a brief video tutorial**
+
 Virtual targets are located in the targets folder along with a PNG version of the same target that you can print and tape to your wall. Any virtual target that is in the targets folder is listed on the add target slide, which you can access by clicking Targets -> Add Target on the main ShootOFF window:
 
 ![The Add Target menu showing targets.](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/add_target_1.png?raw=true)
