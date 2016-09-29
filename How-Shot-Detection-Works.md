@@ -1,4 +1,4 @@
-The webcam feed is provided using's Sarxos's [webcam-capture](http://webcam-capture.sarxos.pl/) library and analyzed using a custom algorithm.
+The webcam feed is provided using OpenCV and processed using a custom algorithm.  Webcam discovery is proved by Sarxos' webcam-capture.
 
 1. The most recent frame is read from the webcam
 2. The brightness is threshold using a moving average of 1/3 of the FPS (333ms)
