@@ -34,6 +34,12 @@ For overscan issues (item #3 above), please see this Engadget article: [Overscan
 
 If auto-calibration remains unusable, scroll to the "Manual Calibration" section of this page to learn how to manually calibrate.
 
+# Using The Arena Tab
+
+Please see this video for a brief overview of using the arena tab: [Using The Arena Tab](https://www.youtube.com/watch?v=oU_Pu7RRMjM)
+
+The arena tab works much like the camera tab does for standard non-projection mode.  You can add targets, resize targets, etc.  With the arena tab, these changes will be reflected on the projection arena.
+
 # Calibration Options
 
 At any point you can set calibration options to one of the three options under Projector -> Calibration Options:
