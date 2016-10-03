@@ -2,6 +2,8 @@ Since version 3.8, ShootOFF supports displaying targets on the projector arena i
 
 # Requirements for perspective projection
 
+**Note: In the latest [ShootOFF nightly builds](http://dev.shootoffapp.com:9090/), only a supported camera OR the paper pattern are required for real world distances.  The camera distance is not necessary.  The following information about requirements is relevant for ShootOFF 3.8 and 3.9 final only.**
+
 There are requirements that must be met for perspective projection to work, otherwise ShootOFF does not have enough information to calculate distances in the real world. Any two out of three of the following points are mandatory -- if just one is missing it will be automatically calculated -- if more than one is missing perspective projection will not work.
 
 1. **A camera that is supported by ShootOFF**
