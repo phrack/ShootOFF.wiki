@@ -269,6 +269,9 @@ super.removeTarget(newTarget.get());
 ***
 ```java
 public void setArenaBackground(LocatedImage background)
+```
+
+```java
 public void setArenaBackground(String defaultResourcePath)
 ```
 
