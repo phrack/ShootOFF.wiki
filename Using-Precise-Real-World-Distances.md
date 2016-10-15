@@ -2,7 +2,7 @@ Since version 3.8, ShootOFF supports displaying targets on the projector arena i
 
 # Requirements for perspective projection
 
-**Note: In the latest [ShootOFF nightly builds](http://dev.shootoffapp.com:9090/), only a supported camera OR the paper pattern are required for real world distances.  The camera distance is not necessary.  The following information about requirements is relevant for ShootOFF 3.8 and 3.9 final only.**
+**Note: In the latest [ShootOFF nightly builds](http://dev.shootoffapp.com:9090/), only a supported camera OR the paper pattern are required for real world distances.  The camera distance is not necessary when using the paper pattern but _IS NECESSARY_ when using a supported camera and no pattern.  The following paragraph about requirements is relevant for ShootOFF 3.8 and 3.9 final only.**
 
 There are requirements that must be met for perspective projection to work, otherwise ShootOFF does not have enough information to calculate distances in the real world. Any two out of three of the following points are mandatory -- if just one is missing it will be automatically calculated -- if more than one is missing perspective projection will not work.
 
@@ -20,7 +20,7 @@ There are requirements that must be met for perspective projection to work, othe
 
 1. **The distance between the camera and the projection screen**
 
-   This distance, if given by the user, must be accurate to within several millimeters (1/4") for precise perspective projection. A soft tape measure is recommended.
+   This distance, if given by the user, must be accurate to within a few inches for precise perspective projection.  The more accurate this measurement is, the more accurate the target sizes will be.  A soft tape measure is recommended.
 
 1. **A paper perspective calibration pattern placed on the projection surface (e.g. screen) before arena calibration**
 
