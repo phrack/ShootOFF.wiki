@@ -269,6 +269,7 @@ super.removeTarget(newTarget.get());
 ***
 ```java
 public void setArenaBackground(LocatedImage background)
+public void setArenaBackground(String defaultResourcePath)
 ```
 
 Set the background of the projector arena to an image that is either a file on the filesystem or a JAR resource. GIF or PNG is preferred because JPG can be flaky with JavaFX.
@@ -276,12 +277,16 @@ Set the background of the projector arena to an image that is either a file on t
 Example usage:
 
 ```java
+// Use backgrounds from the training exercise's jar
 super.setArenaBackground(new LocatedImage(new File("images/some_image.png").toURI().toString()));
 
 String resourceFilename = "background/shotgun_range.gif";
 InputStream is = this.getClass().getClassLoader().getResourceAsStream(resourceFilename);
 LocatedImage img = new LocatedImage(is, resourceFilename);
 super.setArenaBackground(img);
+
+// Use a default background
+setArenaBackground("/arena/backgrounds/indoor_range.gif");
 ```
 
 ***
