@@ -54,6 +54,12 @@ Follow these steps in order:
 
 You must use Java 8u40 or newer. Older versions do not include code ShootOFF requires.
 
+### Why doesn't ShootOFF launch on my Windows computer (Or, ShootOFF stopped working on Windows after Windows 10 upgrade)?
+
+If you have Java installed and ShootOFF is still not starting on your Windows computer, either your version of Java is out of data (See above) or your installation of Java is corrupted.  Try uninstalling Java in Programs And Features (Add/Remove Programs) and reinstalling it from the Java website.
+
+If that does not work, some users have had success with using jarfix to repair their Java file associations.  [See the jarfix site here](https://johann.loefflmann.net/en/software/jarfix/index.html) (Note: ShootOFF does not endorse jarfix, use at your own risk).
+
 ### Why doesn't ShootOFF work on my Mac?
 
 This is typically because a very old version of Java is configured as your system default. Here are the steps to troubleshoot this problem:
@@ -78,6 +84,12 @@ Java(TM) SE Runtime Environment (build 1.6.0_65-b14-468-11M4833)
 Java HotSpot(TM) 64-Bit Server VM (build 20.65-b04-468, mixed mode)`
 
 Set a modern version of Java by copying the path from an appropriate version as listed by the output of `/usr/libexec/java_home -V` into the following command, which you should run on the terminal: `export JAVA_HOME="COPIED_PATH_HERE"`. For example: `export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.8.0_74.jdk/Contents/Home"`.
+
+### Why doesn't ShootOFF work on my Linux computer?
+
+If ShootOFF fails to run, it's likely because you need to preload v4l1compat using:
+
+`export LD_PRELOAD=path_to_v4l1compat; java -jar ShootOFF.jar`
 
 ### The chimes for diagnostic messages get annoying, can I turn them off?
 
