@@ -1,3 +1,7 @@
+[![View a brief video tutorial here](http://img.youtube.com/vi/T-m8Yd6XKv0/0.jpg)](https://www.youtube.com/watch?v=T-m8Yd6XKv0)
+
+**Click the preview above for a brief video tutorial**
+
 The Projector Arena is used for animated targets and can be accessed under the Projector menu on the main ShootOFF window.
 
 # Projector recommendations
