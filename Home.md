@@ -15,7 +15,7 @@ Twitter: https://twitter.com/ShootOFF
 [[Using the Projector Arena | Using-the-Projector-Arena]] <br/>
 [[Using Precise Real World Distances | Using-Precise-Real-World-Distances]] <br/>
 [[Officially Supported Training Exercises | Officially-Supported-Training-Exercises]] <br/>
-[[Getting User-Created Exercises | Getting-User-Created-Exercises]] <br/>
+[[Getting Exercises In Exercise Manager | Getting-Exercises-In-Exercise-Manager]] <br/>
 
 ### Using ShootOFF: Advanced
 
