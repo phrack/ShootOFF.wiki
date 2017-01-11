@@ -38,7 +38,7 @@ iMarksman is fairly expensive because it requires you to have a projector and it
 
 www.lasershot.com
 
-Laser Shot sells another expensive laser shot detector that utilizes a projector. They sell additional games and what ShootOFF calls training protocols separately for about as much as a new console (e.g. XBox) game. One interesting point is that they support detecing infrared shots, which would eliminate the interference concerns ShootOFF uses a multi-faceted approach to address. While they sell hardware, their choices appear to be a suggestion as to what works well and not a hardware lock-in strategy.
+Laser Shot sells another expensive laser shot detector that utilizes a projector. They sell additional games and what ShootOFF calls training protocols separately for about as much as a new console (e.g. XBox) game.
 
 ---
 
