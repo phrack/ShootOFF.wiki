@@ -1,0 +1,5 @@
+[![View a brief video tutorial here](http://img.youtube.com/vi/1UYqb3wNkZM/0.jpg)](https://www.youtube.com/watch?v=1UYqb3wNkZM)
+
+**Click the preview above for a brief video tutorial**
+
+To get exercises created by other users, click Training -> Get Exercises... to open the Exercise Manager. The Exercise Manager will display all exercises known to the official ShootOFF project that are compatible with your version of ShootOFF. To install an exercise, simply click the install button. The install button will show a wait spinner while the exercise is being downloaded and installed. To cancel the install, click the install button a second time while the wait spinner is being displayed. Assuming an exercise is already installed the install button will instead be labeled "uninstall" to let you remove exercises you no longer want. All installed exercises are automatically updated when the Exercise Manager is opened.
