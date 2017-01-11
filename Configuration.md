@@ -1,3 +1,7 @@
+[![View a brief video tutorial here](http://img.youtube.com/vi/GQbYn1Go3WE/0.jpg)](https://www.youtube.com/watch?v=GQbYn1Go3WE)
+
+**Click the preview above for a brief video tutorial**
+
 ShootOFF can be configured by either the command line or GUI. In general, the following properties can be configured:
 
 * <b>Cameras:</b> you can add an arbitrary number of cameras in the GUI and rename them. You may also register IP cameras to use a camera on your network for shot detection. Names persist across sessions, thus in semi-permanent and permanent setups we recommend giving cameras names that describe what they are pointed at (e.g. "Wall" and "Projector"). If no camera is configured the system's default camera is used.
