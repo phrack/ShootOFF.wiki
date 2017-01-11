@@ -1,3 +1,7 @@
+[![View a brief video tutorial here](http://img.youtube.com/vi/d9uJmuxqI7Q/0.jpg)](https://www.youtube.com/watch?v=d9uJmuxqI7Q)
+
+**Click the preview above for a brief video tutorial**
+
 Since version 3.8, ShootOFF supports displaying targets on the projector arena in precise real-world dimensions. This feature is called perspective projection; it allows you to scale a target to the appropriate size to mimic its physical counterpart at specified real-world distances. This is useful if you want to place a competition virtual target at its standard regulation distance (e.g. ISSF targets are typically 50 cm x 50 cm and appear at 10 m for handgun competitions) and have the virtual target appear as it would at that distance in real life. It can also be used by training exercises to make targets appear as if they are moving towards or away from you starting from their real-world size (e.g. launched sporting clays).
 
 # Requirements for perspective projection
