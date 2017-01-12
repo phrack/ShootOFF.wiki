@@ -19,3 +19,7 @@ On ShootOFF's menu bar, select "Targets" then "Add" and click "SimpleBullseye_sc
 Turn on a training exercise appropriate for this target by selecting "Training" on the menu bar then "Shoot for Score". Now, shots that land on a region of the paper target that have a score will be precisely detected and the point value assigned the region will be added to your overall score. Your score will be displayed on the top left the webcam feed. You can clear all shot markers and reset the current training exercise by clicking the "Reset" button near the bottom of the ShootOFF window. This will reset your score to 0 when using Shoot for Score.
 
 You are not obligated to use a paper target or even to turn on a training exercise. As soon as ShootOFF starts running, it will immediately start detecting shots and mark any shot that it detects on the webcam feed.
+
+[![View a brief video ere](http://img.youtube.com/vi/JG71PTRnlUw/0.jpg)](https://www.youtube.com/watch?v=JG71PTRnlUw)
+
+**Click the preview above for a brief video tutorial on exercise settings**
