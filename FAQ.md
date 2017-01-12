@@ -44,6 +44,10 @@ You can use the projector arena on a TV or monitor by placing a sheer curtain (e
 
 ### What do I do if ShootOFF is missing shots?
 
+[![View a brief video tutorial here](http://img.youtube.com/vi/BVl6SyhFZcI/0.jpg)](https://www.youtube.com/watch?v=BVl6SyhFZcI)
+
+**Click the preview above for a brief video tutorial on improving shot detection**
+
 Follow these steps in order:
 
 1. Honestly assess your trigger pull. Is the laser "dot" a nice and crisp circle on the target or is it a jagged smear stretching a distance of half an inch or more? If your trigger pull is particularly sloppy, the laser will swipe across the video feed in a manner that is not detectable by our algorithm. Slow down and work on the fundamentals -- ShootOFF is not [Time Crisis](https://en.wikipedia.org/wiki/Time_Crisis)!
