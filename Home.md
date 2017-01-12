@@ -1,8 +1,10 @@
 Contact: project.shootoff@gmail.com <br/>
 Home Page: http://shootoffapp.com <br/>
-YouTube: http://www.youtube.com/channel/UC8vMpX8x-crjduJ99TR3sAA <br/>
 Reddit: http://www.reddit.com/r/ShootOFF/ <br/>
 Twitter: https://twitter.com/ShootOFF
+
+**Our YouTube has many demonstration videos covering nearly every feature of ShootOFF:<br/>**
+**[Click here to visit us on YouTube](http://www.youtube.com/channel/UC8vMpX8x-crjduJ99TR3sAA) <br/>**
 
 ### Using ShootOFF: The Basics
 
