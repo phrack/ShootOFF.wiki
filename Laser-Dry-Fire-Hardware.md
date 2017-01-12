@@ -10,7 +10,7 @@ Laser Ammo + ShootOFF Review:
 
 "I've been using the ShootOFF program with Surestrike Laser Ammo's .40 adapter for my Glock 23, and .308 adapter for my DPMS LR-308. I've dry fired approximately 600 times using the same base 9mm laser round for both firearms. The combination has been a great way to practice and provide entertainment without the cost and time spent going to a gun range. Obviously it's not a perfect substitute for live fire training since there's dramatic difference in accuracy without recoil, but it's still an effective alternative. Utilizing ShootOFF, I've been able to notice subtle bad habits in firing technique and make adjustments to improve. The only issue I ran into was with the Laser Ammo .308 adapter. The outer rim to the tip of the adapter was slightly larger than it should have been, preventing it from fully seating in the chamber and jamming the bolt. After contacting the manufacturer and following their recommendation, I polished down the over-sized area with a dremel tool which got it working perfectly. Overall, ShootOFF with Laser Ammo has been an excellent way to get in some practice, teach others how to properly handle a firearm, and have some fun without spending a lot of time and money to do it."
 
-[![View a brief video here](http://img.youtube.com/vi/D8h3uIBgm80/0.jpg)](https://www.youtube.com/watch?v=D8h3uIBgm80)
+[![View a brief video here](http://img.youtube.com/vi/D8h3uIBgm80/1.jpg)](https://www.youtube.com/watch?v=D8h3uIBgm80)
 
 **Click the preview above for a brief video demonstrating a Laser Ammo Infrared product with ShootOFF**
 
