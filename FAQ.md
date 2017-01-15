@@ -60,7 +60,7 @@ You must use Java 8u40 or newer. Older versions do not include code ShootOFF req
 
 ### Why doesn't ShootOFF launch on my Windows computer (Or, ShootOFF stopped working on Windows after Windows 10 upgrade)?
 
-If you have Java installed and ShootOFF is still not starting on your Windows computer, either your version of Java is out of data (See above) or your installation of Java is corrupted.  Try uninstalling Java in Programs And Features (Add/Remove Programs) and reinstalling it from the Java website.
+If you have Java installed and ShootOFF is still not starting on your Windows computer, either your version of Java is out of date (See above) or your installation of Java is corrupted.  Try uninstalling Java in Programs And Features (Add/Remove Programs) and reinstalling it from the Java website.  You can get to Programs And Features by hitting the Windows key, typing "Programs and Features" and hitting enter.  Remove the entries labeled "Java Update".  Visit [Java.com](https://java.com/en/download/) to download the latest version.
 
 If that does not work, some users have had success with using jarfix to repair their Java file associations.  [See the jarfix site here](https://johann.loefflmann.net/en/software/jarfix/index.html) (Note: ShootOFF does not endorse jarfix, use at your own risk).
 
