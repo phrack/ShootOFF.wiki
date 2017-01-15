@@ -1,6 +1,6 @@
 In debug mode the ShootOFF's title bar shows the coordinates of the mouse when it is in a camera feed and right clicking a webcam feed brings up two options that are otherwise not available: the ability to record the feed and the ability to open the stream debugger. Recording a video is used to create unit tests for shooting sessions. These tests allow ShootOFF's developers to tweak shot detection to improve its accuracy and ensure that shots that were previously detected do not go missing after tweaks. Users who are having trouble with shot detection under situations that seem reasonable should record a video and send it to us.
 
-Recording can be stopped by right clicking the frame again and hitting "Stop Recording". The recorded video is saved to a file called default.mp4 in the current working directory.
+Recording can be stopped by right clicking the frame again and hitting "Stop Recording". The recorded video is saved to a file called &lt;CameraName&gt;&lt;DateTimeStamp&gt;.mp4 (e.g., Default2017-01-15T09.31.32.379.mp4) in the current working directory.
 
 ![Menus only available in debug mode.](https://github.com/phrack/ShootOFF/blob/gh-pages/wiki_images/debug_menu.png?raw=true)
 
