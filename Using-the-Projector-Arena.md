@@ -24,6 +24,10 @@ When the arena is opened it will try to automatically find the projector, full s
 
 # Troubleshooting
 
+[![View a brief video troubleshooting guide here](http://img.youtube.com/vi/ULHS-k7cq_0/0.jpg)](https://www.youtube.com/watch?v=ULHS-k7cq_0)
+
+**Click the preview above for a brief video troubleshooting guide**
+
 If the arena opens on the wrong display you can hit ESC or F11 (CONTROL + COMMAND + F on Mac) to exit fullscreen. Move the arena to your projector and hit F11 (CONTROL + COMMAND + F on Mac) to put the arena back in fullscreen mode. This will teach ShootOFF which screen is your projector to ensure the arena is opened in the correct place in the future.
 
 Auto-calibration may fail in several conditions, all of which can and should be resolved by the user:
@@ -32,7 +36,7 @@ Auto-calibration may fail in several conditions, all of which can and should be 
 2. The projector is projecting upside-down.
 3. The checkerboard pattern is being cropped by the overscan settings of the projector.  If the pattern does not look exactly like it does in the screenshot above, this is likely the cause.
 4. The projection is not bright enough or have enough contrast for the checkerboard to be detected.
-5. The projection and webcam are not square to each other.  The projection should be as close as possible to a perfect rectangle in the camera feed.
+5. The projection and webcam are not square to each other.  The projection should be as close as possible to a perfect rectangle in the camera feed.  ShootOFF can correct slightly distorted projection areas, however auto-calibration will fail if the corrected projection does not fit in the camera view.
 
 For overscan issues (item #3 above), please see this Engadget article: [Overscan](http://www.engadget.com/2010/05/27/hd-101-overscan-and-why-all-tvs-do-it/).  Scroll down to see two examples of overscan adjustment.  A "1:1 pixel perfect" mode is preferable, but for projectors that do not support it, overscan adjustment on either the projector or by the computer's graphics card is recommended.  There is no universal solution to overscan adjustment that can be described here.
 
