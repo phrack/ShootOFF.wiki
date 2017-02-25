@@ -119,6 +119,21 @@ ShootOFF should work with any infrared trainer when using a camera that does not
 
 ShootOFF's core currently supports multiple resolutions. However, we do not let you change the resolution at this time because the Java implementation of the shot detection algorithm is not well tuned for any resolution but the default. We do not plan to resolve this until we integrate a native implementation of shot detection (in the works) into a later version of ShootOFF.
 
+### How do I ask an actionable question or report a bug?
+
+At a high level we need to know four things to be able to help you or to duplicate the bug:
+
+- What were you trying to accomplish?
+- *How* were you trying to accomplish it? We need details here:
+ - What did you click? 
+ - What buttons on your keyboard did you hit?
+ - What order did you click/hit things in?
+ - Are you running Windows, Linux, or Mac?
+- What did you expect to happen or see?
+- What actually happened? If it's something visual a picture or video is hugely helpful at this point.
+
+The vast majority of the time if we do not give a satisfactory answer the first time or quickly acknowledge a bug report, it is because the details are too vague for us to act on. The people answering your questions are volunteers who do not always have the time or energy to elicit additional information.
+
 ### Will ShootOFF be ported to mobile?
 
 We are planning to port the GUI to tablet devices to control the backend (the part that detects shots and injects them into the virtual world you see from a webcam feed). This is why we made the GUI touch friendly in 3.9. Our ultimate goal is to have the backend running on a single board computer such as the Raspberry Pi while you control the system from a tablet. This will provide the mobility improvements people are looking for when they ask about phone support without compromising performance. Due to performance concerns, it is extremely unlikely we will attempt to make the full ShootOFF system work on phones or tablets any time soon.
