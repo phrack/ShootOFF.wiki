@@ -20,7 +20,7 @@ Twitter: https://twitter.com/ShootOFF
 [[Getting Exercises In Exercise Manager | Getting-Exercises-In-Exercise-Manager]] <br/>
 
 ### Using ShootOFF: Advanced
-
+[[Configuring Point of Impact Adjustment (BETA: ShootOFF 4.0 and newer) | Point-of-Impact-Adjustment]] <br/>
 [[Creating a Virtual Target | Creating-A-Virtual-Target]] <br/>
 [[Tag Semantics | Tag-Semantics]] <br/>
 [[Testing Virtual Targets, Tags, and Training Exercises | Testing-Virtual-Targets,-Tags,-and-Training-Exercises]]
