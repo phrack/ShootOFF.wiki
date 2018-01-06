@@ -54,7 +54,8 @@ Follow these steps in order:
 1. Carefully check your setup for compliance with our [camera setup tips](Camera-Setup-Tips). The camera being too far from the target is a very common problem. If you are unsure if your setup is correct, take a picture, post it on [reddit](https://www.reddit.com/r/ShootOFF/) and ask nicely for advice.
 1. Search [PassMark](https://www.cpubenchmark.net/cpu_list.php) for your CPU. Is the score less than 3000? If so, your hardware is too low performing to ever work well with ShootOFF. Is your score between 3000 and 4000? If so, your hardware is still not particularly great for shot detection, but it should be passable if you are willing to [make some tweaks](https://www.youtube.com/watch?v=BVl6SyhFZcI) and put up with the occasional missed shot. Is your score above 4000? If so, please enter debug mode by running from the command line with `java -jar ShootOFF.jar -d`, right click the video feed and click "Start Recording", take enough shots for some of them to be missed, right click the feed and click "Stop Recording", and finally, email us the video.
 
-_NOTE: There is a bug in ShootOFF 3.10 that can result in ShootOFF failing to work if the projection mode is used and the projector area is too distorted to properly calibrate.  Making the projection area a perfect rectangle in the camera view will fix this issue.  Alternatively, the bug is fixed in the latest nightly build ([Latest builds of ShootOFF available here](http://dev.shootoffapp.com:9090/))_
+_NOTE: There is a bug in ShootOFF 3.10 that can result in ShootOFF failing to work if the projection mode is used and the projector area is too distorted to properly calibrate.  Upgrade to ShootOFF 4.0 or newer.
+
 
 ### What version of Java does ShootOFF require?
 
