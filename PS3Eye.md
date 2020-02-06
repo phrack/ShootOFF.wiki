@@ -8,7 +8,7 @@ https://www.microsoft.com/en-us/download/details.aspx?id=48145
 
 Choose the version for your OS.  In Windows, you can check your computer's OS version by going to the properties in My Computer. Get the x64 file for 64 bit Windows.
 
-- Follow the instructions to install the proper PS3Eye USB driver from this link:   
+- Follow the instructions to install the proper PS3Eye USB driver from this link (use WinUSB NOT libusb-win32):   
 
 https://github.com/cboulay/psmove-ue4/wiki/Windows-PSEye-Setup  
 
