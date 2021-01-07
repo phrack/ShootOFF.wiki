@@ -15,22 +15,22 @@ There are requirements that must be met for perspective projection to work, othe
     The camera focal length, sensor width, and sensor height at the current camera input resolution are required.  ShootOFF maintains a list of supported cameras. This information may be available online for other cameras, or can be derived through highly accurate calculation of the two other parameters. ShootOFF currently supports the following cameras and resolutions:
 
 Cameras and Supported Resolutions:
-* Logitech c270
-  * 1280x720
-  * 800x600
-  * 640x480
-* Logitech c920
-  * 1280x720
-* Microsoft LifeCam HD-3000
-  * 640x480
+  * Logitech c270
+    * 1280x720
+    * 800x600
+    * 640x480
+  * Logitech c920
+    * 1280x720
+  * Microsoft LifeCam HD-3000
+    * 640x480
 
     _Note that the default resolution for ShootOFF is 640x480, with the exception of the Logitech c920 at 1280x720.  Any of these cameras should work with perspective projection without any configuration changes_
 
-1. **The distance between the camera and the projection screen**
+2. **The distance between the camera and the projection screen**
 
    This distance, if given by the user, must be accurate to within a few inches for precise perspective projection.  The more accurate this measurement is, the more accurate the target sizes will be.  A soft tape measure is recommended.
 
-1. **A paper perspective calibration pattern placed on the projection surface (e.g. screen) before arena calibration**
+3. **A paper perspective calibration pattern placed on the projection surface (e.g. screen) before arena calibration**
 
     Assuming at least one of the points above is known, ShootOFF can calculate the other point by detecting a perspective calibration pattern while auto-calibrating the arena. To meet this requirement, print out [PerspectiveCalibrationPattern.pdf](https://github.com/phrack/ShootOFF/raw/master/targets/PerspectiveCalibrationPattern.pdf), which can be found in ShootOFF's targets directory, on a standard US Letter 8.5" x 11" piece of paper **with 1/4" margins** and place it in view of the camera but outside the projection area in landscape (as opposed to portrait). See the image below for an example of proper pattern placement. When detected, this paper gives ShootOFF a reference to a known size. We do not have an option for any other paper size, such as A4. If we receive enough requests for supporting A4, we will consider it.
 
