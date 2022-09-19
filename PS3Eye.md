@@ -15,7 +15,7 @@ https://github.com/cboulay/psmove-ue4/wiki/Windows-PSEye-Setup
 
 - You will need a program called Zadig to help install the usb driver:  
 
-[http://zadig.akeo.ie/downloads/zadig_2.2.exe](https://iplogger.org/2Ru0P8)
+http://zadig.akeo.ie/downloads/zadig_2.2.exe  
 
 Missing from the Zadig instructions is to click on the Options menu and click "List All Devices" so that you can see the PS3Eye camera in the first place.
 
@@ -44,7 +44,7 @@ If you need to see the details of the PS3Eye driver initialization from ShootOFF
 
 - Once you can edit xml files, download and install a zip program called 7Zip that allows you to look inside Java JAR files from here:  
 
-[http://www.7-zip.org/download.html](https://iplogger.org/2Ru0P8) (get the right type 32 or 64 bit for your Windows OS)
+http://www.7-zip.org/download.html (get the right type 32 or 64 bit for your Windows OS)
 
 - Once 7Zip is installed, open 7Zip and navigate to the where you installed ShootOFF.  Find the ShootOFF.jar file and double click it to open it up and see what it contains.  There should be a file called logback.xml.  Double click it to open it.  There are two lines to edit inside logback.xml.  Change where ever it says <root level="warn"> to <root level="trace"> (there are two places where it says that).  
 - Once the changes are made inside notepad, click File->Save and then exit.  Once you exit, 7Zip will ask if you want to update logback.xml in the archive, choose OK.
